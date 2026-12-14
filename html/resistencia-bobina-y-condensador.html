@@ -72,8 +72,8 @@
 <h2>L</h2>
 <section class="level2" data-number="3.2" id="respuesta-de-una-bobina">
 <h3 class="" data-number="3.2">Respuesta de una bobina</h3>
-<p>La característica básica de una bobina es su <strong>inductancia</strong>, que se denota mediante la letra <strong>L</strong> y se mide en <strong>Henrios (H)</strong>. En corriente alterna, sin embargo, no basta con este valor sino que su respuesta será diferente para distintas frecuencias de funcionamiento.</p>
-<p>En una bobina ideal, U = Xₗ·I. La tensión adelanta 90° a la intensidad.</p>
+<p>La característica básica de una bobina es su <strong>inductancia</strong>, que se denota mediante la letra <strong>L</strong> y se mide en <strong>henrios (H)</strong>; en muchos enunciados se la llama <strong>coeficiente de autoinducción</strong>. En corriente alterna, sin embargo, no basta con este valor sino que su respuesta será diferente para distintas frecuencias de funcionamiento.</p>
+<p>En corriente alterna, la bobina se opone al paso de la corriente con su <strong>reactancia inductiva</strong>, <span class="math inline">\(X_L=\omega L=2\pi f L\)</span>, que se mide en ohmios y crece con la frecuencia: a más frecuencia, más se opone. En una bobina ideal se cumple U = Xₗ·I, como la ley de Ohm con Xₗ en lugar de R, y la tensión adelanta 90° a la intensidad. Por ejemplo, una bobina de 0,2 H conectada a 230 V y 50 Hz tiene Xₗ = 2π·50·0,2 ≈ 62,8 Ω, así que por ella circulan I = 230/62,8 ≈ 3,66 A, retrasados 90° respecto a la tensión.</p>
 <details class="ampliacion"><summary><strong>Para ampliar: deducción mediante cálculo</strong></summary>
 <p>Si a una bobina de valor <strong>L henrios (H)</strong> se la somete a una intensidad sinusoidal de <strong>valor eficaz I</strong> y <strong>pulsación ω</strong>, la intensidad instantánea que circula por la bobina es:</p>
 <p><span class="math display">\[
@@ -109,8 +109,8 @@ X_L=\omega \cdot L
 <h2>C</h2>
 <section class="level2" data-number="3.3" id="respuesta-de-un-condensador">
 <h3 class="" data-number="3.3">Respuesta de un condensador</h3>
-<p>La característica básica de un condensador es su <strong>capacitancia</strong> o capacidad, que se denota mediante la letra <strong>C</strong> y se mide en <strong>Faradios (F)</strong>. En corriente alterna, sin embargo, no basta con este valor sino que su respuesta será diferente para distintas frecuencias de funcionamiento.</p>
-<p>En un condensador ideal, I = U/X꜀. La intensidad adelanta 90° a la tensión.</p>
+<p>La característica básica de un condensador es su <strong>capacitancia</strong> o capacidad, que se denota mediante la letra <strong>C</strong> y se mide en <strong>faradios (F)</strong>. En corriente alterna, sin embargo, no basta con este valor sino que su respuesta será diferente para distintas frecuencias de funcionamiento.</p>
+<p>En corriente alterna, el condensador se opone al paso de la corriente con su <strong>reactancia capacitiva</strong>, <span class="math inline">\(X_C=1/(\omega C)=1/(2\pi f C)\)</span>, que también se mide en ohmios pero disminuye con la frecuencia: a más frecuencia, menos se opone. En un condensador ideal se cumple I = U/X꜀, y la intensidad adelanta 90° a la tensión. Por ejemplo, un condensador de 30 μF conectado a 230 V y 50 Hz tiene X꜀ = 1/(2π·50·30·10⁻⁶) ≈ 106,1 Ω, así que por él circulan I = 230/106,1 ≈ 2,17 A, adelantados 90° respecto a la tensión.</p>
 <details class="ampliacion"><summary><strong>Para ampliar: deducción mediante cálculo</strong></summary>
 <p>Si a un condensador de valor <strong>C faradios (F)</strong> se le somete a una tensión sinusoidal de valor eficaz U y pulsación ω, la tensión instantánea aplicada al condensador es: <span class="math display">\[u(t) = (\sqrt{2} U) \cdot {\operatorname{sen}}(\omega t + \varphi)\]</span></p>
 <p>Aplicando la ley que rige un condensador, <span class="math inline">\(i(t) = C \cdot du(t) / dt\)</span>, la intensidad instantánea que circula por el condensador es: <span class="math display">\[
@@ -139,6 +139,7 @@ X_C=\frac{1}{\omega \cdot C}
 </div>
 <section class="level2" data-number="3.4" id="cuadro-resumen-con-las-respuestas-r-l-y-c">
 <h2 class="" data-number="3.4">Cuadro resumen con las respuestas R, L y C</h2>
+<p>La tabla reúne lo que necesitas de cada componente para resolver circuitos. La columna «Relación tensión/intensidad» da el cociente U/I, en ohmios (R, Xₗ o X꜀), y la columna «Desfase» da φ = φᵤ − φᵢ, el ángulo que la tensión adelanta a la intensidad: positivo en la bobina y negativo en el condensador, porque en él es la intensidad la que va por delante. Tenla a mano en los circuitos RLC.</p>
 <div class="tabla-estilo-libro">
 <div class="tabla-desplazable" tabindex="0" role="region" aria-label="Tabla: desplaza horizontalmente si es necesario"><table class="caption-top table tabla-datos">
 <colgroup>
@@ -188,7 +189,7 @@ X_C=\frac{1}{\omega \cdot C}
 </div>
 </section>
 </details><div class="bloque bloque-actividad" id="reactancias-practica"><p class="bloque-titulo">Ahora inténtalo: reactancias y desfase</p><p>A 50 Hz, calcula Xₗ para L = 100/π mH y X꜀ para C = 500/π μF. Si se aplica 100 V eficaces a cada componente por separado, calcula cada corriente e indica si adelanta o retrasa a la tensión. Convierte primero mH y μF a H y F.</p><details><summary>Comprobar</summary>
-<p>Xₗ = 10 Ω; X꜀ = 20 Ω. En la bobina: I = 10 A y retrasa 90°. En el condensador: I = 5 A y adelanta 90°. Xₗ y X꜀ son módulos positivos; el signo de la componente vertical depende del elemento.</p>
+<p>Xₗ = 10 Ω; X꜀ = 20 Ω. En la bobina: I = 10 A y retrasa 90°. En el condensador: I = 5 A y adelanta 90°. Xₗ y X꜀ son módulos positivos; el signo del desfase (+90° o −90°) lo pone el elemento, no la reactancia.</p>
 </details></div>
 </div>
 </div>

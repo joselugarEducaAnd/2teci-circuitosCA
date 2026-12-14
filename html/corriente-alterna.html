@@ -58,9 +58,9 @@
 <section class="level2" data-number="2.1" id="descripción-de-una-señal-sinusoidal">
 <h2>Amplitud, periodo, frecuencia y pulsación</h2>
 <p>Una función sinusoidal es una función periódica porque se repite a intervalos regulares de tiempo. El tiempo que tarda en repetirse se llama <strong>periodo (T)</strong> y se mide en <strong>segundos (s)</strong>. Se denomina <strong>frecuencia</strong> al número de veces que se repite la señal en un segundo, su unidad es el <strong>hercio (Hz)</strong>. La relación entre frecuencia y periodo es inversa: <span class="math inline">\(f = 1/T\)</span>.</p>
-<p>En una señal sinusoidal:</p>
+<p>Una señal sinusoidal se escribe, en su forma más sencilla, como <span class="math inline">\(f(t)=A_p\cdot{\operatorname{sen}}(\omega t)\)</span>. En esa expresión:</p>
 <ul>
-<li><strong><span class="math inline">\(A_p\)</span></strong> es la <strong>amplitud</strong>, es decir, el máximo valor que alcanza la señal.</li>
+<li><strong><span class="math inline">\(A_p\)</span></strong> es la <strong>amplitud</strong>, es decir, el máximo valor que alcanza la señal. También se llama <strong>valor de pico</strong> o <strong>valor máximo</strong>: son tres nombres de lo mismo.</li>
 <li><strong><span class="math inline">\(\omega\)</span></strong> es la <strong>frecuencia angular</strong> o <strong>pulsación</strong> expresada en <strong>rad/s</strong>, tiene unidades de velocidad angular. Su valor es: <span class="math inline">\(\omega = 2\pi \cdot f = \frac{2\pi}{T}\)</span>.</li>
 <li><strong><span class="math inline">\(t\)</span></strong> es el <strong>tiempo</strong> medido en <strong>segundos (s)</strong>.</li>
 
@@ -70,6 +70,7 @@
 
 </div>
 <div class="marco-formula"><p class="formula-bloque">\[f=\frac{1}{T},\qquad \omega=2\pi f=\frac{2\pi}{T}\]</p></div></section><section id="leer-onda"><h2>Leer una gráfica</h2>
+<p>En la gráfica siguiente, el eje horizontal es el tiempo, en milisegundos, y el vertical, el valor de la señal. Para leerla, busca el punto más alto (la amplitud) y mide el tiempo entre dos puntos equivalentes, por ejemplo dos máximos seguidos (el periodo); con el periodo ya puedes calcular la frecuencia y la pulsación.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
 <p><img class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejemploSinusoidal.png" style="width:100%;max-width:700px"/></p>
@@ -85,7 +86,7 @@
 
 </ul>
 </div>
-</details><div class="bloque bloque-actividad" id="lectura-grafica"><p class="bloque-titulo">Ahora inténtalo: magnitudes de una gráfica</p><p>En la gráfica anterior, lee el máximo y el mínimo, calcula el valor pico a pico y mide el tiempo entre dos máximos consecutivos. Obtén la frecuencia. La ordenada es una magnitud genérica sin unidad indicada; no le asignes voltios ni amperios.</p><details><summary>Comprobar</summary>
+</details><div class="bloque bloque-actividad" id="lectura-grafica"><p class="bloque-titulo">Ahora inténtalo: magnitudes de una gráfica</p><p>En la gráfica anterior, lee el máximo y el mínimo, calcula el valor pico a pico (la distancia entre el máximo y el mínimo) y mide el tiempo entre dos máximos consecutivos. Obtén la frecuencia. La ordenada es una magnitud genérica sin unidad indicada; no le asignes voltios ni amperios.</p><details><summary>Comprobar</summary>
 <p>Máximo: +5; mínimo: −5; pico a pico: 10 unidades de la ordenada. T = 20 ms = 0,020 s; f = 1/0,020 = 50 Hz.</p>
 </details></div><div class="bloque bloque-actividad" id="relaciones-tfw"><p class="bloque-titulo">Ahora inténtalo: relacionar T, f y ω</p><p>Una señal tiene un periodo de 2,5 ms. Expresa T en segundos y calcula f en Hz y kHz, y ω en rad/s. Después obtén el periodo de una señal de 0,20 kHz.</p><details><summary>Comprobar</summary>
 <p class="formula-bloque">\[T=2,5\cdot10^{-3}\ \mathrm{s};\quad f=400\ \mathrm{Hz}=0,40\ \mathrm{kHz};\quad\omega=800\pi\ \mathrm{rad/s}\]</p><p>Para 0,20 kHz = 200 Hz: T = 0,005 s = 5 ms.</p>

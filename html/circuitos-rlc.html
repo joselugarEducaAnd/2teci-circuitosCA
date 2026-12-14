@@ -55,6 +55,7 @@
 <h2>Serie</h2>
 <section class="level2" data-number="5.1" id="circuito-rlc-serie">
 <h3 class="" data-number="5.1">Circuito RLC serie</h3>
+<p>En un circuito RLC serie, la resistencia, la bobina y el condensador están uno detrás de otro, así que por los tres circula la <strong>misma intensidad</strong> I. Cada uno tiene su tensión: Uᵣ = I·R, en fase con I; Uₗ = I·Xₗ, adelantada 90°; y U꜀ = I·X꜀, retrasada 90°. Como Uₗ y U꜀ apuntan en sentidos opuestos (míralo en el diagrama de tensiones de más abajo), se restan: el circuito se comporta como una resistencia R con una sola reactancia, X = Xₗ − X꜀, y con ella se usa el triángulo de impedancias. Por ejemplo, con Xₗ = 50 Ω y X꜀ = 20 Ω queda X = 30 Ω, positiva: el circuito es inductivo. Si X꜀ fuera mayor que Xₗ, X saldría negativa y el circuito sería capacitivo. El recuadro resume el método.</p>
 <div class="bloque bloque-teoria"><p class="bloque-titulo">Cómo resolver un RLC serie</p>
 <ol>
 <li><span class="math inline">\(X_L=2\pi fL\)</span> y <span class="math inline">\(X_C=1/(2\pi fC)\)</span>.</li>
@@ -166,7 +167,7 @@ X_C &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot 50 \cdot \frac{1}{2\pi} \c
 </div>
 </div>
 </div>
-<p><strong>3. Cálculo de la Intensidad (<span class="math inline">\(\vec{I}\)</span>):</strong> Aplicamos la Ley de Ohm generalizada. Tomamos la tensión como referencia de fase (<span class="math inline">\(0^\circ\)</span>):</p>
+<p><strong>3. Cálculo de la Intensidad (<span class="math inline">\(\vec{I}\)</span>):</strong> Aplicamos la ley de Ohm generalizada, I = U/Z, que es la ley de Ohm con la impedancia en lugar de la resistencia. Tomamos la tensión como referencia de fase (<span class="math inline">\(0^\circ\)</span>):</p>
 <p class="formula-bloque">\[I=\frac{230}{22,36}=10,29\ \mathrm{A};\quad\varphi_I=0^\circ-(-26,56^\circ)=+26,56^\circ\]</p><p>Las tensiones de cada elemento se obtienen con Uᵣ = IR, Uₗ = IXₗ y U꜀ = IX꜀. Sin redondear antes la corriente: Uᵣ ≈ 205,72 V a +26,56°; Uₗ ≈ 102,86 V a +116,56°; U꜀ ≈ 205,72 V a −63,44°. Uᵣ está en fase con I; Uₗ adelanta 90° a I y U꜀ retrasa 90°. Su suma fasorial recupera U = 230 V a 0°.</p>
 <p><span class="math display">\[\boxed{\vec{I} = 10,29 \angle 26,56^\circ\ \text{A}}\]</span></p>
 <hr/>
@@ -206,7 +207,7 @@ Disponemos de una resistencia <span class="math inline">\(R=8 \ \Omega\)</span>,
 <section class="level2" data-number="5.2" id="circuito-rlc-paralelo">
 <h3 class="" data-number="5.2">Circuito RLC Paralelo</h3>
 <section id="calculo-corrientes"><h3>Sumar las corrientes de rama</h3>
-<p>La tensión es común a todas las ramas. Tómala como referencia horizontal. Dibuja Iᵣ a 0°, Iₗ hacia abajo e I꜀ hacia arriba. La componente vertical total es I꜀ − Iₗ.</p><div class="marco-formula"><p class="formula-bloque">\[I_R=U/R,\quad I_L=U/X_L,\quad I_C=U/X_C\]</p></div><div class="marco-formula"><p class="formula-bloque">\[I=\sqrt{I_R^2+(I_C-I_L)^2}\]</p></div><p class="formula-bloque">\[\varphi_I=\arctan\!\left(\frac{I_C-I_L}{I_R}\right),\qquad\varphi=-\varphi_I\]</p><p>Si I꜀ &gt; Iₗ, la corriente adelanta y el conjunto es capacitivo. Si Iₗ &gt; I꜀, retrasa y es inductivo. Usa el signo de las corrientes, no la regla de Xₗ − X꜀ del circuito serie.</p>
+<p>La tensión es común a todas las ramas. Tómala como referencia horizontal. Dibuja Iᵣ a 0°, Iₗ hacia abajo e I꜀ hacia arriba. La componente vertical total es I꜀ − Iₗ.</p><div class="marco-formula"><p class="formula-bloque">\[I_R=U/R,\quad I_L=U/X_L,\quad I_C=U/X_C\]</p></div><div class="marco-formula"><p class="formula-bloque">\[I=\sqrt{I_R^2+(I_C-I_L)^2}\]</p></div><p class="formula-bloque">\[\varphi_I=\arctan\!\left(\frac{I_C-I_L}{I_R}\right),\qquad\varphi=-\varphi_I\]</p><p>Como la tensión es la referencia (φᵤ = 0), el desfase del circuito es φ = φᵤ − φᵢ = −φᵢ. Si I꜀ &gt; Iₗ, la corriente adelanta y el conjunto es capacitivo. Si Iₗ &gt; I꜀, retrasa y es inductivo. Usa el signo de las corrientes, no la regla de Xₗ − X꜀ del circuito serie.</p>
 </section>
 <p>De forma análoga al circuito serie, el circuito RLC paralelo es el estándar para analizar componentes conectados a la misma tensión.</p>
 <div class="quarto-layout-panel" data-layout="[60, 40]">

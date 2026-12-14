@@ -51,10 +51,16 @@
 </button></header>
 <div class="box-content">
 <div id="20260707010353IDEV006" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260707010353IDEV006&quot;}">
-<style class="chrome-sda">.exe-content{--chrome:#943d48;--chrome-osc:#752933;--chrome-tinte:#f8eff0;--chrome-linea:#e4c8cc}</style><p><strong>Potencias</strong></p><p>En corriente continua, la potencia era simple: <span class="math inline">\(P = V \cdot I\)</span>. Sin embargo, en corriente alterna, el desfase entre tensión e intensidad hace que aparezcan <strong>tres magnitudes de potencia que conviene distinguir</strong>.</p>
+<style class="chrome-sda">.exe-content{--chrome:#943d48;--chrome-osc:#752933;--chrome-tinte:#f8eff0;--chrome-linea:#e4c8cc}</style><p><strong>Potencias</strong></p><p>En corriente continua, la potencia era simple: <span class="math inline">\(P = U \cdot I\)</span>. Sin embargo, en corriente alterna, el desfase entre tensión e intensidad hace que aparezcan <strong>tres magnitudes de potencia que conviene distinguir</strong>.</p>
 <section class="level2" data-number="6.1" id="conceptos-fundamentales">
 <h2 class="" data-number="6.1">Conceptos Fundamentales</h2>
-<p>Cuando aplicamos una tensión alterna a una carga, la energía fluye. Dependiendo de si la carga almacena energía (bobinas/condensadores) o la consume (resistencias), definimos:</p>
+<p>Cuando aplicamos una tensión alterna a una carga, la energía fluye, pero no toda se aprovecha. Las resistencias consumen la energía que reciben; las bobinas y los condensadores, en cambio, la almacenan durante un cuarto de ciclo y la devuelven a la red en el siguiente. Por eso se distinguen tres potencias:</p>
+<ul>
+<li>La <strong>potencia activa</strong> (P) es la que la carga convierte de verdad en calor, luz o movimiento. Se mide en vatios (W).</li>
+<li>La <strong>potencia reactiva</strong> (Q) es la que bobinas y condensadores toman y devuelven en cada ciclo para crear sus campos magnético y eléctrico. No produce trabajo, pero la corriente que la transporta también circula por los cables. Se mide en voltamperios reactivos (var) y lleva signo: es positiva en las cargas inductivas y negativa en las capacitivas.</li>
+<li>La <strong>potencia aparente</strong> (S) es el producto de la tensión y la intensidad eficaces, S = U·I, y es la que tienen que soportar los cables y los transformadores. Se mide en voltamperios (VA).</li>
+</ul>
+<p>Por ejemplo, una estufa solo tiene potencia activa: todo lo que recibe lo convierte en calor. Un motor, además de la activa que mueve su eje, necesita potencia reactiva para crear su campo magnético. La tabla siguiente reúne las tres: en cada fila, su símbolo, su unidad, la fórmula para calcularla y lo que significa físicamente. Tenla a mano para los problemas.</p>
 <div class="tabla-desplazable" tabindex="0" role="region" aria-label="Tabla: desplaza horizontalmente si es necesario"><table class="tabla-datos"><thead><tr><th>Símbolo</th><th>Nombre</th><th>Unidad</th><th>Expresión</th><th>Significado físico</th></tr></thead><tbody><tr><td><span class="math inline">\(P\)</span></td><td><strong>Potencia activa</strong></td><td>Vatio (<strong>W</strong>)</td><td><span class="math inline">\(P = U \cdot I \cdot \cos \varphi\)</span></td><td>Es la <strong>potencia útil</strong>, la que realmente realiza un trabajo (calor, luz, movimiento). Se disipa en las resistencias.</td></tr><tr><td><span class="math inline">\(Q\)</span></td><td><strong>Potencia reactiva</strong></td><td>Voltamperio reactivo (<strong>var</strong>)</td><td><span class="math inline">\(Q = U \cdot I \cdot {\operatorname{sen}} \varphi\)</span></td><td>Es una potencia “de ida y vuelta”. No realiza trabajo útil; simplemente se dedica a crear y destruir campos magnéticos (bobinas) y eléctricos (condensadores). El intercambio se repite durante cada ciclo; no produce trabajo neto, pero incrementa la corriente de línea.</td></tr><tr><td><span class="math inline">\(S\)</span> (o <span class="math inline">\(|\vec{S}|\)</span>)</td><td><strong>Potencia aparente</strong></td><td>Voltamperio (<strong>VA</strong>)</td><td><span class="math inline">\(S = U \cdot I = \sqrt{P^2 + Q^2}\)</span></td><td>Su módulo combina P y Q y, junto con la tensión, determina la intensidad que deben soportar cables y transformadores.</td></tr></tbody></table></div>
 <p><strong>Unidades:</strong> P en W, Q en var y S en VA. En algunos enunciados encontrarás VAr o VAR para la potencia reactiva; aquí usaremos var. No intercambies estas unidades.</p>
 <hr/>
@@ -62,7 +68,7 @@
 </section>
 <section class="level2" data-number="6.2" id="potencia-en-los-elementos-básicos">
 <h2 class="" data-number="6.2">Potencia en los Elementos Básicos</h2>
-<p>Analicemos qué ocurre en cada componente puro observando sus ondas de tensión (marrón) y potencia instantánea (rojo).</p>
+<p>Analicemos qué ocurre en cada componente puro observando sus ondas de tensión u(t), intensidad i(t) y, en rojo, potencia instantánea p(t). La <strong>potencia instantánea</strong> es el producto u(t)·i(t) en cada momento: mientras es positiva, el componente toma energía de la red; mientras es negativa, la devuelve. Debajo de la figura, una tabla resume para cada componente su desfase y sus potencias activa y reactiva.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
 <p><img class="img-fluid figure-img" src="../content/resources/ondas_potencia.png" style="width:100.0%"/></p>
@@ -138,6 +144,7 @@ Table 6.1: Resumen de potencias por componente.
 <li><strong>Hipotenusa:</strong> Potencia aparente S.</li>
 <li><strong>Cateto Horizontal:</strong> Potencia Activa (<span class="math inline">\(P\)</span>).</li>
 <li><strong>Cateto Vertical:</strong> Potencia Reactiva (<span class="math inline">\(Q\)</span>).</li>
+<li><strong>Ángulo entre S y P:</strong> φ, el mismo desfase del circuito; por eso cos φ = P/S y tan φ = Q/P.</li>
 </ul>
 <details><summary>Para ampliar: potencia compleja</summary>
 <p>Matemáticamente, definimos la <strong>Potencia Compleja (<span class="math inline">\(\vec{S}\)</span>)</strong> como:</p>
@@ -198,8 +205,18 @@ f.d.p. = \cos \varphi = \frac{P}{S}
 </div>
 </div><div class="bloque bloque-actividad"><p class="bloque-titulo">Comprueba el triángulo</p><p>Si P = 300 W y Q = −400 var, calcula S, el factor de potencia y el carácter.</p><details><summary>Comprobar</summary>
 <p>S = 500 VA; cos φ = 0,60. Es capacitivo porque Q &lt; 0.</p>
-</details></div><section id="completar-problemas"><h2>Completa las potencias de los problemas que ya empezaste</h2>
-<p>No son ejercicios nuevos: recupera los resultados corregidos de los problemas 2 y 10. No repitas sus cálculos de corrientes y tensiones.</p><div class="bloque bloque-actividad"><p class="bloque-titulo">Problema 2: termina el apartado d)</p><p>Usa I y φ para calcular P, Q y S. Dibuja el triángulo y justifica el signo de Q. Contrasta P = I²R con P = UI cos φ.</p></div><div class="bloque bloque-actividad"><p class="bloque-titulo">Problema 10: termina b) y c)</p><p>Usa las corrientes de rama y la corriente total: calcula el factor de potencia y P, Q y S. Toma φ = −φᵢ. El apartado d) sigue siendo «Para ampliar».</p></div>
+</details></div><section id="varias-cargas"><h2>Varias cargas en la misma instalación</h2>
+<p>Una instalación real tiene varias cargas conectadas en paralelo a la misma línea: lámparas, estufas, motores. Para hallar la potencia total no hace falta resolver el circuito: la <strong>potencia activa total</strong> es la suma de las potencias activas de cada carga, y la <strong>reactiva total</strong>, la suma de las reactivas, cada una con su signo (positiva si la carga es inductiva, negativa si es capacitiva). La aparente total <strong>no</strong> es la suma de las aparentes: se calcula con el triángulo, a partir de P y Q totales. Con ella salen el factor de potencia de la instalación y la intensidad que circula por los cables que llegan a ella, I = S/U.</p>
+<div class="bloque bloque-resuelto"><p class="bloque-titulo">Ejemplo: una estufa y un motor</p>
+<p>A una línea de 230 V se conectan una estufa de 1000 W (cos φ = 1) y un motor de 2000 VA con cos φ = 0,6 inductivo.</p>
+<ul>
+<li>Motor: P = 2000·0,6 = 1200 W; como sen φ = 0,8, Q = 2000·0,8 = 1600 var.</li>
+<li>Totales: P = 1000 + 1200 = 2200 W; Q = 0 + 1600 = 1600 var.</li>
+<li>Aparente: S = √(2200² + 1600²) ≈ 2720 VA, no 1000 + 2000 = 3000 VA.</li>
+<li>Factor de potencia de la instalación: cos φ = 2200/2720 ≈ 0,81 inductivo. Intensidad: I = 2720/230 ≈ 11,8 A.</li>
+</ul>
+</div></section><section id="completar-problemas"><h2>Completa las potencias de los problemas que ya empezaste</h2>
+<p>No son ejercicios nuevos: recupera los resultados corregidos de los problemas 2 y 10. No repitas sus cálculos de corrientes y tensiones. Además de P = U·I·cos φ y Q = U·I·sen φ, puedes calcular las potencias componente a componente: en un circuito serie, P = I²·R y Q = I²·X, con X = Xₗ − X꜀; en uno paralelo, P = U·Iᵣ y Q = U·(Iₗ − I꜀).</p><div class="bloque bloque-actividad"><p class="bloque-titulo">Problema 2: termina el apartado d)</p><p>Usa I y φ para calcular P, Q y S. Dibuja el triángulo y justifica el signo de Q. Contrasta P = I²R con P = UI cos φ.</p></div><div class="bloque bloque-actividad"><p class="bloque-titulo">Problema 10: termina b) y c)</p><p>Usa las corrientes de rama y la corriente total: calcula el factor de potencia y P, Q y S. Toma φ = −φᵢ. El apartado d) sigue siendo «Para ampliar».</p></div>
 </section>
 <section id="compensar-motor"><h2>Reducir la intensidad de línea</h2>
 <p>Recuerda: P es potencia activa; Q, reactiva; S = √(P² + Q²) y cos φ = P/S. La compensación cambia Q, no el trabajo que realiza la carga.</p><section class="level3 unnumbered" id="por-qué-el-consumo-es-inductivo">
@@ -211,7 +228,7 @@ f.d.p. = \cos \varphi = \frac{P}{S}
 <p><span class="math display">\[
 I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
 \]</span></p>
-<p>Si el <span class="math inline">\(\cos \varphi\)</span> es bajo, la Intensidad Total (<span class="math inline">\(I\)</span>) se dispara para mantener la misma potencia útil (<span class="math inline">\(P\)</span>). Esto provoca:</p>
+<p>Si el <span class="math inline">\(\cos \varphi\)</span> es bajo, la intensidad total (<span class="math inline">\(I\)</span>), que es la que circula por la línea (los cables que llevan la corriente desde la red hasta la instalación) y por eso se llama también <strong>intensidad de línea</strong>, se dispara para mantener la misma potencia útil (<span class="math inline">\(P\)</span>). Esto provoca:</p>
 <div style="margin-top: -1em;">
 </div>
 <ol type="1">
@@ -257,6 +274,7 @@ I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
 <hr/>
 
 <hr/>
+<p>El cálculo del condensador sigue tres pasos, que resumen las fórmulas de debajo. Del factor de potencia inicial y del deseado salen los ángulos φ₁ y φ₂. Del triángulo de potencias sale la reactiva antes y después, Q = P·tan φ, porque Q es el cateto vertical, P el horizontal y P no cambia al compensar. La diferencia Q꜀ = Q₂ − Q₁ es la reactiva que tiene que aportar el condensador. Para pasar de Q꜀ a la capacidad se usa lo que ya sabes del condensador: conectado a la tensión U de la red, su corriente es I꜀ = U/X꜀ = 2πfC·U y su reactiva, en valor absoluto, |Q꜀| = U·I꜀ = 2πfC·U²; despejando C sale la última fórmula.</p>
 <div class="marco-formula"><p class="formula-bloque">\[\varphi_1=\arccos(\cos\varphi_1),\quad\varphi_2=\arccos(\cos\varphi_2)\]</p></div><div class="marco-formula"><p class="formula-bloque">\[Q_1=P\tan\varphi_1,\quad Q_2=P\tan\varphi_2\]</p></div><div class="marco-formula"><p class="formula-bloque">\[Q_C=Q_2-Q_1,\qquad C=\frac{|Q_C|}{2\pi f U^2}\]</p></div><p>Usamos Q꜀ con signo: será negativa para un condensador. Su magnitud |Q꜀| es la reactiva que debe compensar. Introduce P en W, Q en var, U eficaz en V y f en Hz: C sale en F. Multiplica por 10⁶ para pasar a μF. Algunos solucionarios llaman Q꜀ a la magnitud positiva; explicita siempre tu convenio.</p></section><div class="bloque bloque-actividad"><p class="bloque-titulo">Comprueba que lo tienes</p>
 <p>Si <span class="math inline">\(P\)</span> se mantiene y la compensación reduce <span class="math inline">\(|Q|\)</span>, ¿qué debe ocurrir con <span class="math inline">\(S\)</span> y con la intensidad de línea?</p>
 <details><summary>Comprobar</summary><p>Ambas disminuyen: <span class="math inline">\(S=\sqrt{P^2+Q^2}\)</span> e <span class="math inline">\(I=S/U\)</span>.</p></details>
@@ -345,7 +363,7 @@ I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
 <hr/>
 <p><strong>9.</strong> Una carga de corriente alterna monofásica de <span class="math inline">\(50\ \text{Hz}\)</span> es alimentada a una tensión de <span class="math inline">\(220\ \text{V}\)</span> (valor eficaz). Sabiendo que la potencia aparente absorbida por dicha carga es de <span class="math inline">\(20\ \text{kVA}\)</span>, con <span class="math inline">\(\cos \varphi = 0,8\)</span> inductivo, se pide:</p>
 <p>    <strong>a)</strong> Las potencias activa y reactiva consumidas por la carga.<br/>
-    <strong>b)</strong> La impedancia compleja de la carga.<br/>
+    <strong>b)</strong> La impedancia de la carga (módulo y ángulo).<br/>
     <strong>c)</strong> El condensador que conectado en paralelo con la carga hace que el factor de potencia de la instalación sea <span class="math inline">\(0,95\)</span> inductivo.</p>
 <p><strong>Soluciones:</strong> <strong>a)</strong> <span class="math inline">\(P = 16\ \text{kW}\)</span>; <span class="math inline">\(\quad Q = 12\ \text{kvar}\)</span>. <strong>b)</strong> <span class="math inline">\(\vec{Z} = 1,936 + \mathrm{j}1,452\ \Omega\)</span> (<span class="math inline">\(2,42 \angle 36,87^\circ\ \Omega\)</span>). <strong>c)</strong> <span class="math inline">\(Q_C = 6740,8\ \text{var} \Rightarrow C = 443,3\ \mu\text{F}\)</span>.</p>
 </div>

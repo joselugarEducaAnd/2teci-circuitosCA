@@ -51,7 +51,7 @@
 </button></header>
 <div class="box-content">
 <div id="20260707010353IDEV004" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260707010353IDEV004&quot;}">
-<style class="chrome-sda">.exe-content{--chrome:#943d48;--chrome-osc:#752933;--chrome-tinte:#f8eff0;--chrome-linea:#e4c8cc}</style><p>La impedancia describe la oposición de un circuito a la corriente sinusoidal. Relaciona tensión e intensidad eficaces y contiene también su desfase. Usaremos los fasores que ya conoces, sin volver a construirlos desde cero.</p><div class="quarto-figure quarto-figure-center">
+<style class="chrome-sda">.exe-content{--chrome:#943d48;--chrome-osc:#752933;--chrome-tinte:#f8eff0;--chrome-linea:#e4c8cc}</style><p>La <strong>impedancia</strong> (Z) describe la oposición de un circuito, o de una parte de él, a la corriente sinusoidal: es lo que hacen juntas R, Xₗ y X꜀. Relaciona tensión e intensidad eficaces y contiene también su desfase. En la figura, el generador aplica una tensión U a la impedancia Z y por ella circula una intensidad I: el módulo de Z es el cociente U/I y su ángulo, φ = φᵤ − φᵢ, es lo que la tensión adelanta a la intensidad. Usaremos los fasores que ya conoces, sin volver a construirlos desde cero.</p><div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
 <p><img class="img-fluid figure-img" src="../content/resources/circuito1.png" width="400"/></p>
 <figcaption>Circuito con Impedancia</figcaption>
@@ -86,6 +86,7 @@ X=Z \cdot {\operatorname{sen}} \varphi
 \]</span></p></li>
 </ul>
 </section><section id="fresnel-construccion"><h2>Construir el diagrama de Fresnel</h2>
+<p>El <strong>diagrama de Fresnel</strong> es el dibujo de los fasores de un circuito; también lo verás llamado <strong>diagrama fasorial</strong> o diagrama vectorial: son tres nombres de lo mismo. El triángulo de impedancias se dibuja con las mismas reglas.</p>
 <p>Configura la calculadora en DEG para obtener los ángulos en grados. Dibuja R horizontal y X vertical: hacia arriba si X &gt; 0, hacia abajo si X &lt; 0. La diagonal tiene módulo Z; su ángulo es φ. Para pasar al diagrama de tensiones de un circuito serie, toma la corriente como referencia y multiplica R y X por I. Las tensiones se suman como vectores, no como números positivos.</p><p class="formula-bloque">\[Z=\sqrt{R^2+X^2},\quad\varphi=\arctan(X/R)\]</p><p>Con φ &gt; 0 la corriente retrasa a la tensión: carácter inductivo. Con φ &lt; 0, adelanta: carácter capacitivo.</p><div class="bloque bloque-resuelto"><p class="bloque-titulo">Ejemplo</p>
 <p><strong>Determina el valor de la resistencia y reactancia de una impedancia que está sometida a una tensión de 220 V y por la que circula una intensidad de 10 A. Se sabe que la tensión está adelantada 30º con respecto a la intensidad.</strong></p>
 <p><em>Solución:</em></p>
@@ -105,7 +106,7 @@ X &= 11 \ \Omega
 }
 \]</span></p>
 <p>Se trata de una reactancia <strong>inductiva</strong>.</p>
-</div><div class="bloque bloque-actividad" id="impedancia-practica"><p class="bloque-titulo">Ahora inténtalo: impedancia y componentes</p><p><strong>Ahora inténtalo: identificar una carga</strong></p>
+</div><div class="bloque bloque-actividad" id="impedancia-practica"><p class="bloque-titulo">Ahora inténtalo: identificar una carga</p>
 <div style="margin-top: -1em;">
 </div>
 <p>Una “Caja Negra” (impedancia desconocida) tiene un valor de <span class="math inline">\(\vec{Z} = 20 \angle 45^\circ \ \Omega\)</span> a una frecuencia de <span class="math inline">\(50 \ \text{Hz}\)</span>.</p>
@@ -197,9 +198,10 @@ X &= 11 \ \Omega
 \]</span></p>
 <p>Como puedes observar, trabajar en paralelo es más dificultoso que hacerlo en serie.</p>
 </div>
-<hr/>
+</section>
+</details>
 <div class="bloque bloque-actividad"><p class="bloque-titulo">🏠 Ejercicios Propuestos</p>
-<p>Intenta resolver los siguientes problemas para afianzar el manejo de impedancias y números complejos. Recuerda aplicar la “Regla de Oro” del anexo.</p>
+<p>Intenta resolver los siguientes problemas para afianzar el manejo de impedancias. Se resuelven con el triángulo de impedancias; la forma binómica (con j) que aparece en algunas soluciones es de la ampliación.</p>
 <p><strong>1. Circuito R-C Serie</strong></p>
 <div style="margin-top: -1em;">
 </div>
@@ -208,10 +210,10 @@ X &= 11 \ \Omega
 </div>
 <ol type="a">
 <li>Calcula la reactancia capacitiva <span class="math inline">\(X_C\)</span>.</li>
-<li>Determina la impedancia total en forma binómica y polar.</li>
+<li>Determina la impedancia total: módulo y ángulo (forma polar).</li>
 </ol>
 <ul>
-<li><em>Solución:</em> <span class="math inline">\(\vec{Z} = 10 - 31,83 \mathrm{j} \ \Omega = 33,36 \angle -72,56^\circ \ \Omega\)</span>.</li>
+<li><em>Solución:</em> <span class="math inline">\(\vec{Z} = 33,36 \angle -72,56^\circ \ \Omega\)</span> (en forma binómica, <span class="math inline">\(10 - 31,83 \mathrm{j} \ \Omega\)</span>).</li>
 </ul>
 <p><strong>2. Bobina Real</strong></p>
 <div style="margin-top: -1em;">
@@ -224,9 +226,9 @@ X &= 11 \ \Omega
 <li>Si duplicamos la frecuencia a <span class="math inline">\(120 \ \text{Hz}\)</span>, ¿cuál sería la nueva impedancia?</li>
 </ol>
 <ul>
-<li><em>Solución (<span class="math inline">\(60 \text{Hz}\)</span>):</em> <span class="math inline">\(\vec{Z} = 4 + 7,54 \mathrm{j} \ \Omega\)</span>.</li>
+<li><em>Solución (<span class="math inline">\(60 \text{Hz}\)</span>):</em> <span class="math inline">\(\vec{Z} = 8,54 \angle 62,05^\circ \ \Omega\)</span> (en forma binómica, <span class="math inline">\(4 + 7,54 \mathrm{j} \ \Omega\)</span>).</li>
 </ul>
-<div class="bloque bloque-nota"><p class="bloque-titulo">Más ejercicios</p><p><strong>Para practicar más:</strong> ejercicios 1, 2, 5, 6, 7 y 8. <strong>Para ampliar:</strong> ejercicio 4, asociación mixta.</p></div>
+<div class="bloque bloque-nota"><p class="bloque-titulo">Más ejercicios</p><p><strong>Para practicar más:</strong> ejercicios 1, 2, 6 y 7; el 8, cuando hayas estudiado el circuito RLC paralelo, porque suma corrientes de ramas en paralelo. <strong>Para ampliar:</strong> ejercicios 4 y 5, asociaciones mixtas.</p></div>
 <p><strong>4. Impedancia Mixta</strong></p>
 <div style="margin-top: -1em;">
 </div>
@@ -238,10 +240,10 @@ X &= 11 \ \Omega
 </figure>
 </div>
 <ul>
-<li><em>Solución 1:</em> <span class="math inline">\(\vec{Z} = 50 + 68,21 \mathrm{j} \ \Omega = 84,57 \angle 53,76^\circ \ \Omega\)</span>.</li>
-<li><em>Solución 2:</em> <span class="math inline">\(\vec{Z} = 19,40 + 0,78 \mathrm{j} \ \Omega = 19,42 \angle 2,3^\circ \ \Omega\)</span>.</li>
+<li><em>Solución 1:</em> <span class="math inline">\(\vec{Z} = 50 + 68,21 \mathrm{j} \ \Omega\)</span> = <span class="math inline">\(84,57 \angle 53,76^\circ \ \Omega\)</span>.</li>
+<li><em>Solución 2:</em> <span class="math inline">\(\vec{Z} = 19,40 + 0,78 \mathrm{j} \ \Omega\)</span> = <span class="math inline">\(19,42 \angle 2,3^\circ \ \Omega\)</span>.</li>
 </ul>
-<p><strong>5. Análisis Fasorial</strong></p>
+<p><strong>5. Análisis Fasorial</strong> (para ampliar: circuito mixto)</p>
 <div style="margin-top: -1em;">
 </div>
 <p>Dibuja el diagrama fasorial correspondiente al circuito de la figura y calcula la tensión en la bobina.</p>
@@ -279,7 +281,7 @@ X &= 11 \ \Omega
 <li>El triángulo de impedancias.</li>
 </ol>
 <ul>
-<li><em>Solución:</em> <span class="math inline">\(a) \ R=30 \ \Omega ;b) \ X_c=26,46 \ \Omega; c) \ \vec{Z} = 40 \angle -41,41^\circ \ \Omega\)</span>.</li>
+<li><em>Solución:</em> a) <span class="math inline">\(R=30 \ \Omega\)</span>; b) <span class="math inline">\(X_C=26,46 \ \Omega\)</span>; c) <span class="math inline">\(\vec{Z} = 40 \angle -41,41^\circ \ \Omega\)</span>.</li>
 </ul>
 <p><strong>8. Corrientes en Paralelo</strong></p>
 <div style="margin-top: -1em;">
@@ -307,11 +309,9 @@ X &= 11 \ \Omega
 <li>El valor de <span class="math inline">\(L\)</span>.</li>
 </ol>
 <ul>
-<li><em>Solución:</em> <span class="math inline">\(a) \ 6,93 \ \text{A} ;b) \ 31,75 \ \Omega; c) \ 63,66 \ \text{mH}\)</span>.</li>
+<li><em>Solución:</em> a) <span class="math inline">\(6,93 \ \text{A}\)</span>; b) <span class="math inline">\(31,75 \ \Omega\)</span>; c) <span class="math inline">\(63,66 \ \text{mH}\)</span>.</li>
 </ul>
 </div>
-</section>
-</details>
 </div>
 </div>
 </article>
