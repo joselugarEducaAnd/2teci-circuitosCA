@@ -23,77 +23,75 @@ button.secondary{background:#fff;color:var(--purple);border:1px solid var(--purp
 .generator-note{margin:.2rem 0 .8rem;padding:.7rem .8rem;border-left:5px solid var(--purple);background:#f1f0fb}
 .dataset{margin:.8rem 0 0;padding:.75rem .85rem;border:1px solid #8bc9b6;border-radius:.55rem;background:#effaf6}
 .dataset strong,.dataset span{display:block}.dataset span{margin:.25rem 0;font-variant-numeric:tabular-nums}.dataset p{margin:.35rem 0 0}
-.results{display:grid;grid-template-columns:repeat(4,minmax(135px,1fr));gap:.65rem;margin:1rem 0}
-.card{border-left:5px solid var(--purple);border-radius:.4rem;background:#fff;box-shadow:0 1px 5px #0002;padding:.65rem}
-.card span{display:block;color:var(--muted);font-size:.8rem}.card strong{font-size:1.08rem}
-.wide{grid-column:span 2}
-.formula{background:#fff8f0;border:1px solid #f2c49d;border-radius:.55rem;padding:.75rem;margin:.9rem 0}
-.formula code{font-family:"DejaVu Sans Mono",ui-monospace,monospace;white-space:normal}
+.results{width:100%;border-collapse:collapse;margin:1rem 0;background:#fff;font-variant-numeric:tabular-nums}
+.results caption{text-align:left;font-weight:700;padding:.2rem 0 .5rem}
+.results th,.results td{border:1px solid var(--line);padding:.55rem .65rem;text-align:left}
+.results thead th{background:var(--soft);color:var(--purple)}
+.results td{font-weight:700}
+.aviso{margin:1rem 0;padding:.75rem .85rem;border-left:5px solid var(--orange);background:#fff8f0}
 .triangles{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .triangle{border:1px solid var(--line);border-radius:.65rem;background:white;padding:.55rem}
 .triangle h2{font-size:1rem;margin:.2rem;color:var(--purple)}
 svg{display:block;width:100%;height:auto;min-height:220px}
 .note{margin:.75rem 0 0;color:var(--muted);font-size:.88rem}
-@media(max-width:820px){.inputs{grid-template-columns:repeat(2,minmax(130px,1fr))}.results{grid-template-columns:repeat(2,minmax(135px,1fr))}}
-@media(max-width:620px){.app{padding:.65rem}.inputs,.triangles,.results{grid-template-columns:1fr}.wide{grid-column:auto}svg{min-height:205px}}
+@media(max-width:820px){.inputs{grid-template-columns:repeat(2,minmax(130px,1fr))}}
+@media(max-width:620px){.app{padding:.65rem}.inputs,.triangles{grid-template-columns:1fr}.results,.results caption,.results tbody{display:block}.results thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.results tr{display:grid;grid-template-columns:1fr 1fr}.results tbody th{grid-column:span 2;background:var(--soft)}.results td::before{content:attr(data-l);display:block;font-size:.78rem;font-weight:400;color:var(--muted)}svg{min-height:205px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <main class="app">
 <h1>Corrector del factor de potencia</h1>
-<p class="lead">Introduce los datos eficaces de una carga monofásica inductiva. El condensador se conecta en paralelo.</p>
-<p id="generator-help" class="generator-note"><strong>Para tu miniinforme:</strong> pulsa «Generar mis datos» y anota el conjunto obtenido en la tabla vacía de tu plantilla antes de calcular.</p>
+<p class="lead">Escribe los datos de un motor monofásico y la capacidad del condensador que vas a conectar en paralelo con él. El corrector no calcula la capacidad: te enseña qué pasa en la línea con la que tú pongas.</p>
+<p id="generator-help" class="generator-note"><strong>Para tu miniinforme:</strong> pulsa «Generar mis datos» y anota el conjunto en la tabla de tu plantilla. Cuando hayas calculado la capacidad, vuelve aquí con tus datos y escríbela.</p>
 <form id="controls" novalidate aria-describedby="generator-help">
 <div class="inputs">
 <label for="p">Potencia activa P (kW)<input id="p" name="p" type="number" min="0.1" max="100" step="0.1" value="5" inputmode="decimal"></label>
 <label for="cos1">cos φ inicial<input id="cos1" name="cos1" type="number" min="0.1" max="0.999" step="0.01" value="0.70" inputmode="decimal"></label>
-<label for="cos2">cos φ objetivo<input id="cos2" name="cos2" type="number" min="0.1" max="1" step="0.01" value="0.95" inputmode="decimal"></label>
-<label for="u">Tensión eficaz U (V)<input id="u" name="u" type="number" min="50" max="1000" step="1" value="230" inputmode="decimal"></label>
+<label for="u">Tensión eficaz U (V)<input id="u" name="u" type="number" min="50" max="1000" step="1" value="220" inputmode="decimal"></label>
 <label for="f">Frecuencia f (Hz)<input id="f" name="f" type="number" min="1" max="400" step="1" value="50" inputmode="decimal"></label>
+<label for="c">Capacidad C (μF)<input id="c" name="c" type="number" min="0" max="100000" step="0.01" value="227.39" inputmode="decimal"></label>
 </div>
 <div class="actions"><button type="button" id="generate-data">Generar mis datos</button><button type="button" class="secondary" id="reset-example">Restablecer ejemplo</button><div id="error" role="alert" aria-live="assertive"></div></div>
 <div id="dataset" class="dataset" role="status" aria-live="polite" tabindex="-1" hidden>
 <strong>Tu conjunto de datos</strong>
 <span id="dataset-values"></span>
-<p>Escribe estos cinco datos en tu copia del miniinforme. Si vuelves a generar, utiliza el último conjunto mostrado.</p>
+<p>Escribe estos cinco datos en tu copia del miniinforme: si recargas la página, se pierden. Si vuelves a generar, utiliza el último conjunto.</p>
 </div>
 </form>
+<p id="falta" class="aviso" hidden>Escribe en «Capacidad C» la que has calculado, en μF, para ver qué pasa en la línea.</p>
 <section id="output" aria-live="polite" aria-atomic="true">
-<div class="results">
-<div class="card"><span>φ inicial</span><strong id="phi1">—</strong></div>
-<div class="card"><span>φ objetivo</span><strong id="phi2">—</strong></div>
-<div class="card"><span>Q inicial</span><strong id="q1">—</strong></div>
-<div class="card"><span>Q objetivo</span><strong id="q2">—</strong></div>
-<div class="card wide"><span>Q<sub>C</sub> necesaria (capacitiva)</span><strong id="qc">—</strong></div>
-<div class="card wide"><span>Capacidad C</span><strong id="c">—</strong></div>
-<div class="card"><span>Intensidad antes</span><strong id="i1">—</strong></div>
-<div class="card"><span>Intensidad después</span><strong id="i2">—</strong></div>
-</div>
-<p><strong>Contraste de cálculo</strong></p><div class="formula"><code id="formula">—</code></div>
+<table class="results"><caption>Lo que mide la línea</caption>
+<thead><tr><th scope="col">Magnitud</th><th scope="col">Sin condensador</th><th scope="col">Con tu condensador</th></tr></thead>
+<tbody>
+<tr><th scope="row">cos φ</th><td id="cosa" data-l="Sin él">—</td><td id="cosd" data-l="Con él">—</td></tr>
+<tr><th scope="row">Potencia reactiva Q</th><td id="q1" data-l="Sin él">—</td><td id="q2" data-l="Con él">—</td></tr>
+<tr><th scope="row">Potencia aparente S</th><td id="s1" data-l="Sin él">—</td><td id="s2" data-l="Con él">—</td></tr>
+<tr><th scope="row">Intensidad de línea I</th><td id="i1" data-l="Sin él">—</td><td id="i2" data-l="Con él">—</td></tr>
+</tbody></table>
+<p id="pasado" class="aviso" hidden>Q sale negativa: tu condensador aporta más reactiva de la que pide el motor.</p>
 <div class="triangles">
-<div class="triangle"><h2>Antes de compensar</h2><svg id="tri1" viewBox="0 0 360 260" role="img" aria-labelledby="t1title t1desc"></svg></div>
-<div class="triangle"><h2>Después de compensar</h2><svg id="tri2" viewBox="0 0 360 260" role="img" aria-labelledby="t2title t2desc"></svg></div>
+<div class="triangle"><h2>Sin condensador</h2><svg id="tri1" viewBox="0 0 360 260" role="img" aria-labelledby="t1title t1desc"></svg></div>
+<div class="triangle"><h2>Con tu condensador</h2><svg id="tri2" viewBox="0 0 360 260" role="img" aria-labelledby="t2title t2desc"></svg></div>
 </div>
-<p class="note">Los dos triángulos usan la misma escala. Q positiva indica carácter inductivo; Q<sub>C</sub> es negativa porque la aporta el condensador.</p>
+<p class="note">Los dos triángulos usan la misma escala. Q positiva es inductiva; Q<sub>C</sub> es negativa porque la aporta el condensador.</p>
 </section>
 </main>
 <script>
 "use strict";
-function calculateValues({pKw,cos1,cos2,u,f}){
-  const values=[pKw,cos1,cos2,u,f];
+function calculateValues({pKw,cos1,u,f,cUf}){
+  const values=[pKw,cos1,u,f,cUf];
   if(!values.every(Number.isFinite)) throw new Error("Completa todos los datos con valores numéricos.");
   if(pKw<=0||u<=0||f<=0) throw new Error("P, U y f deben ser mayores que cero.");
-  if(cos1<=0||cos1>=1||cos2<=0||cos2>1) throw new Error("Los factores de potencia deben estar entre 0 y 1.");
-  if(cos2<cos1) throw new Error("El cos φ objetivo debe ser igual o mayor que el inicial.");
+  if(cos1<=0||cos1>=1) throw new Error("El cos φ inicial debe estar entre 0 y 1.");
+  if(cUf<=0) throw new Error("La capacidad debe ser mayor que cero.");
   const pW=pKw*1000;
-  const phi1=Math.acos(cos1),phi2=Math.acos(cos2);
-  const q1=pW*Math.tan(phi1),q2=pW*Math.tan(phi2);
-  const qcSigned=q2-q1;
-  const cF=Math.abs(qcSigned)/(2*Math.PI*f*u*u);
-  const s1=pW/cos1,s2=pW/cos2;
-  const i1=s1/u,i2=s2/u;
-  return {pKw,pW,cos1,cos2,u,f,phi1,phi2,q1,q2,qcSigned,cF,s1,s2,i1,i2};
+  const q1=pW*Math.tan(Math.acos(cos1));
+  const qcSigned=-2*Math.PI*f*cUf*1e-6*u*u;
+  const q2=q1+qcSigned;
+  const s1=Math.hypot(pW,q1),s2=Math.hypot(pW,q2);
+  const cos2=pW/s2,i1=s1/u,i2=s2/u;
+  return {pKw,pW,cos1,cos2,u,f,cUf,q1,q2,qcSigned,s1,s2,i1,i2};
 }
 function es(value,digits=2){return value.toLocaleString("es-ES",{minimumFractionDigits:digits,maximumFractionDigits:digits})}
 function set(id,text){document.getElementById(id).textContent=text}
@@ -101,28 +99,30 @@ function triangle(svgId,data,finalState){
   const svg=document.getElementById(svgId);
   const p=data.pW/1000,q=(finalState?data.q2:data.q1)/1000,s=(finalState?data.s2:data.s1)/1000;
   const max=Math.max(data.pW/1000,data.q1/1000);
-  const scale=135/max,ox=40,oy=170,x=ox+p*scale,y=oy-q*scale;
+  const scale=Math.min(135/max,data.q2<0?45/(-data.q2/1000):Infinity),ox=40,oy=170,x=ox+p*scale,y=oy-q*scale;
   const color=finalState?"#087f5b":"#b42318";
   const titleId=finalState?"t2title":"t1title",descId=finalState?"t2desc":"t1desc";
   const qc=data.qcSigned/1000;
-  const arrow=finalState?'<line x1="'+(x+16)+'" y1="'+(oy-data.q1/1000*scale)+'" x2="'+(x+16)+'" y2="'+y+'" stroke="#453f93" stroke-width="2" marker-end="url(#arr-'+svgId+')"/><text x="20" y="235" font-size="12" fill="#453f93">Qc '+es(qc,2)+' kvar</text>':"";
-  svg.setAttribute("aria-label",(finalState?"Después":"Antes")+" de compensar: P "+es(p,2)+" kW, Q "+es(q,2)+" kvar, S "+es(s,2)+" kVA");
-  svg.innerHTML='<title id="'+titleId+'">'+(finalState?"Triángulo después de compensar":"Triángulo antes de compensar")+'</title><desc id="'+descId+'">P horizontal, Q inductiva vertical y S como hipotenusa.</desc><defs><marker id="arr-'+svgId+'" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#453f93"/></marker></defs><line x1="'+ox+'" y1="'+oy+'" x2="292" y2="'+oy+'" stroke="#64748b"/><line x1="'+ox+'" y1="'+oy+'" x2="'+ox+'" y2="18" stroke="#64748b"/><polygon points="'+ox+','+oy+' '+x+','+oy+' '+x+','+y+'" fill="'+color+'18" stroke="'+color+'" stroke-width="3"/><line x1="'+ox+'" y1="'+oy+'" x2="'+x+'" y2="'+y+'" stroke="'+color+'" stroke-width="3"/><text x="'+((ox+x)/2-28)+'" y="'+(oy+18)+'" font-size="12">P '+es(p,2)+' kW</text><text x="'+(x+28)+'" y="'+((oy+y)/2)+'" font-size="12">Q '+es(q,2)+' kvar</text><text x="'+((ox+x)/2-22)+'" y="'+((oy+y)/2-7)+'" font-size="12" fill="'+color+'">S '+es(s,2)+' kVA</text>'+arrow;
+  const arrow=finalState?'<line x1="'+(x+16)+'" y1="'+(oy-data.q1/1000*scale)+'" x2="'+(x+16)+'" y2="'+y+'" stroke="#453f93" stroke-width="2" marker-end="url(#arr-'+svgId+')"/><text x="20" y="250" font-size="12" fill="#453f93">Qc de tu condensador: '+es(qc,2)+' kvar</text>':"";
+  svg.setAttribute("aria-label",(finalState?"Con tu condensador":"Sin condensador")+": P "+es(p,2)+" kW, Q "+es(q,2)+" kvar, S "+es(s,2)+" kVA");
+  svg.innerHTML='<title id="'+titleId+'">'+(finalState?"Triángulo de potencias con tu condensador":"Triángulo de potencias sin condensador")+'</title><desc id="'+descId+'">P horizontal, Q vertical y S como hipotenusa.</desc><defs><marker id="arr-'+svgId+'" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#453f93"/></marker></defs><line x1="'+ox+'" y1="'+oy+'" x2="292" y2="'+oy+'" stroke="#64748b"/><line x1="'+ox+'" y1="'+oy+'" x2="'+ox+'" y2="18" stroke="#64748b"/><polygon points="'+ox+','+oy+' '+x+','+oy+' '+x+','+y+'" fill="'+color+'18" stroke="'+color+'" stroke-width="3"/><line x1="'+ox+'" y1="'+oy+'" x2="'+x+'" y2="'+y+'" stroke="'+color+'" stroke-width="3"/><text x="'+((ox+x)/2-28)+'" y="'+(oy+18)+'" font-size="12">P '+es(p,2)+' kW</text><text x="'+(x+28)+'" y="'+((oy+y)/2)+'" font-size="12">Q '+es(q,2)+' kvar</text><text x="'+((ox+x)/2-22)+'" y="'+((oy+y)/2-7)+'" font-size="12" fill="'+color+'">S '+es(s,2)+' kVA</text>'+arrow;
 }
 function update(){
-  const error=document.getElementById("error");
+  const error=document.getElementById("error"),output=document.getElementById("output"),falta=document.getElementById("falta");
+  const num=id=>{const v=document.getElementById(id).value.trim();return v===""?NaN:Number(v)};
+  if(document.getElementById("c").value.trim()===""){error.textContent="";output.hidden=true;falta.hidden=false;return}
+  falta.hidden=true;
   try{
-    const data=calculateValues({pKw:Number(document.getElementById("p").value),cos1:Number(document.getElementById("cos1").value),cos2:Number(document.getElementById("cos2").value),u:Number(document.getElementById("u").value),f:Number(document.getElementById("f").value)});
+    const data=calculateValues({pKw:num("p"),cos1:num("cos1"),u:num("u"),f:num("f"),cUf:num("c")});
     error.textContent="";
-    const deg=180/Math.PI;
-    set("phi1",es(data.phi1*deg,2)+"°");set("phi2",es(data.phi2*deg,2)+"°");
+    set("cosa",es(data.cos1,3));set("cosd",es(data.cos2,3)+(data.q2<-0.5?" (capacitivo)":""));
     set("q1",es(data.q1/1000,2)+" kvar");set("q2",es(data.q2/1000,2)+" kvar");
-    set("qc",es(data.qcSigned/1000,2)+" kvar");set("c",es(data.cF*1e6,2)+" μF");
+    set("s1",es(data.s1/1000,2)+" kVA");set("s2",es(data.s2/1000,2)+" kVA");
     set("i1",es(data.i1,2)+" A");set("i2",es(data.i2,2)+" A");
-    set("formula","Qc = Q₂ − Q₁ = "+es(data.q2/1000,2)+" − "+es(data.q1/1000,2)+" = "+es(data.qcSigned/1000,2)+" kvar;  C = |Qc|/(2πfU²) = "+es(data.cF*1e6,2)+" μF");
+    document.getElementById("pasado").hidden=!(data.q2<-0.5);
     triangle("tri1",data,false);triangle("tri2",data,true);
-    document.getElementById("output").hidden=false;
-  }catch(err){error.textContent=err.message;document.getElementById("output").hidden=true}
+    output.hidden=false;
+  }catch(err){error.textContent=err.message;output.hidden=true}
 }
 document.getElementById("controls").addEventListener("input",update);
 function randomInt(min,max){
@@ -137,16 +137,18 @@ function randomInt(min,max){
 }
 function setInput(id,value){document.getElementById(id).value=value}
 function generateData(){
-  const pKw=randomInt(18,80)/10;
-  const cos1=randomInt(60,86)/100;
-  const cos2=randomInt(90,98)/100;
-  const voltages=[220,230,240];
-  const u=voltages[randomInt(0,voltages.length-1)];
-  const f=50;
-  setInput("p",pKw.toFixed(1));setInput("cos1",cos1.toFixed(2));setInput("cos2",cos2.toFixed(2));setInput("u",u);setInput("f",f);
+  const f=50,voltages=[220,230,240];
+  let pKw,cos1,u,imax,cosNec;
+  do{
+    pKw=randomInt(18,80)/10;cos1=randomInt(60,86)/100;u=voltages[randomInt(0,voltages.length-1)];
+    imax=Math.ceil(pKw*1000/(u*randomInt(90,98)/100)*10)/10;
+    cosNec=pKw*1000/(u*imax);
+  }while(cosNec<0.90||cosNec>0.98);
+  setInput("p",pKw.toFixed(1));setInput("cos1",cos1.toFixed(2));setInput("u",u);setInput("f",f);setInput("c","");
   update();
-  set("dataset-values","P = "+es(pKw,1)+" kW · cos φ inicial = "+es(cos1,2)+" inductivo · cos φ objetivo = "+es(cos2,2)+" · U = "+u+" V eficaces · f = "+f+" Hz");
+  set("dataset-values","P = "+es(pKw,1)+" kW · cos φ inicial = "+es(cos1,2)+" inductivo · U = "+u+" V eficaces · f = "+f+" Hz · Intensidad máxima de la línea = "+es(imax,1)+" A");
   const dataset=document.getElementById("dataset");dataset.hidden=false;dataset.focus();fitLocalFrame();
+  return {pKw,cos1,u,f,imax};
 }
 function resetExample(){document.getElementById("controls").reset();document.getElementById("dataset").hidden=true;update();document.getElementById("p").focus();fitLocalFrame()}
 document.getElementById("generate-data").addEventListener("click",generateData);
