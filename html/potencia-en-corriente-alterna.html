@@ -61,7 +61,7 @@
 <li>La <strong>potencia aparente</strong> (S) es el producto de la tensión y la intensidad eficaces, S = U·I, y es la que tienen que soportar los cables y los transformadores. Se mide en voltamperios (VA).</li>
 </ul>
 <p>Por ejemplo, una estufa solo tiene potencia activa: todo lo que recibe lo convierte en calor. Un motor, además de la activa que mueve su eje, necesita potencia reactiva para crear su campo magnético. La tabla siguiente reúne las tres: en cada fila, su símbolo, su unidad, la fórmula para calcularla y lo que significa físicamente. Tenla a mano para los problemas.</p>
-<div class="tabla-desplazable" tabindex="0" role="region" aria-label="Tabla: desplaza horizontalmente si es necesario"><table class="tabla-datos"><thead><tr><th>Símbolo</th><th>Nombre</th><th>Unidad</th><th>Expresión</th><th>Significado físico</th></tr></thead><tbody><tr><td><span class="math inline">\(P\)</span></td><td><strong>Potencia activa</strong></td><td>Vatio (<strong>W</strong>)</td><td><span class="math inline">\(P = U \cdot I \cdot \cos \varphi\)</span></td><td>Es la <strong>potencia útil</strong>, la que realmente realiza un trabajo (calor, luz, movimiento). Se disipa en las resistencias.</td></tr><tr><td><span class="math inline">\(Q\)</span></td><td><strong>Potencia reactiva</strong></td><td>Voltamperio reactivo (<strong>var</strong>)</td><td><span class="math inline">\(Q = U \cdot I \cdot {\operatorname{sen}} \varphi\)</span></td><td>Es una potencia “de ida y vuelta”. No realiza trabajo útil; simplemente se dedica a crear y destruir campos magnéticos (bobinas) y eléctricos (condensadores). El intercambio se repite durante cada ciclo; no produce trabajo neto, pero incrementa la corriente de línea.</td></tr><tr><td><span class="math inline">\(S\)</span> (o <span class="math inline">\(|\vec{S}|\)</span>)</td><td><strong>Potencia aparente</strong></td><td>Voltamperio (<strong>VA</strong>)</td><td><span class="math inline">\(S = U \cdot I = \sqrt{P^2 + Q^2}\)</span></td><td>Su módulo combina P y Q y, junto con la tensión, determina la intensidad que deben soportar cables y transformadores.</td></tr></tbody></table></div>
+<div class="tabla-desplazable" tabindex="0" role="region" aria-label="Tabla: desplaza horizontalmente si es necesario"><table class="tabla-datos"><thead><tr><th>Símbolo</th><th>Nombre</th><th>Unidad</th><th>Expresión</th><th>Significado físico</th></tr></thead><tbody><tr><td><span class="math inline">\(P\)</span></td><td><strong>Potencia activa</strong></td><td>Vatio (<strong>W</strong>)</td><td><span class="math inline">\(P = U \cdot I \cdot \cos \varphi\)</span></td><td>Es la que se convierte en calor, luz o movimiento.</td></tr><tr><td><span class="math inline">\(Q\)</span></td><td><strong>Potencia reactiva</strong></td><td>Voltamperio reactivo (<strong>var</strong>)</td><td><span class="math inline">\(Q = U \cdot I \cdot {\operatorname{sen}} \varphi\)</span></td><td>Es una potencia “de ida y vuelta”. No realiza trabajo útil; simplemente se dedica a crear y destruir campos magnéticos (bobinas) y eléctricos (condensadores). El intercambio se repite durante cada ciclo; no produce trabajo neto, pero incrementa la corriente de línea.</td></tr><tr><td><span class="math inline">\(S\)</span> (o <span class="math inline">\(|\vec{S}|\)</span>)</td><td><strong>Potencia aparente</strong></td><td>Voltamperio (<strong>VA</strong>)</td><td><span class="math inline">\(S = U \cdot I = \sqrt{P^2 + Q^2}\)</span></td><td>Su módulo combina P y Q y, junto con la tensión, determina la intensidad que deben soportar cables y transformadores.</td></tr></tbody></table></div>
 <p><strong>Unidades:</strong> P en W, Q en var y S en VA. En algunos enunciados encontrarás VAr o VAR para la potencia reactiva; aquí usaremos var. No intercambies estas unidades.</p>
 <hr/>
 
@@ -71,14 +71,14 @@
 <p>Analicemos qué ocurre en cada componente puro observando sus ondas de tensión u(t), intensidad i(t) y, en rojo, potencia instantánea p(t). La <strong>potencia instantánea</strong> es el producto u(t)·i(t) en cada momento: mientras es positiva, el componente toma energía de la red; mientras es negativa, la devuelve. Debajo de la figura, una tabla resume para cada componente su desfase y sus potencias activa y reactiva.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/ondas_potencia.png" style="width:100.0%"/></p>
+<p><img alt="Tres gráficas de tensión, intensidad y potencia. En la resistencia, la potencia nunca es negativa. En la bobina y en el condensador, la potencia es positiva y negativa a partes iguales, y su media es cero." class="img-fluid figure-img" src="../content/resources/ondas_potencia.png" style="width:100.0%"/></p>
 <figcaption>Ondas de potencia instantánea en R, L y C</figcaption>
 </figure>
 </div>
 <div class="quarto-float quarto-figure quarto-figure-center anchored" id="tbl-potencias-componentes">
 <figure class="quarto-float quarto-float-tbl figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-potencias-componentes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table 6.1: Resumen de potencias por componente.
+Tabla 6.1: Resumen de potencias por componente.
 </figcaption>
 <div aria-describedby="tbl-potencias-componentes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="tabla-desplazable" tabindex="0" role="region" aria-label="Tabla: desplaza horizontalmente si es necesario"><table class="caption-top table tabla-datos">
@@ -156,7 +156,7 @@ Table 6.1: Resumen de potencias por componente.
 <div class="quarto-layout-cell" style="flex-basis: 40.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/triangulo_potencias_gen.png" width="400"/></p>
+<p><img alt="Triángulo de potencias de una carga inductiva: P en horizontal, Q hacia arriba y S como hipotenusa, con el ángulo φ entre P y S." class="img-fluid figure-img" src="../content/resources/triangulo_potencias_gen.png" width="400"/></p>
 <figcaption>Triángulo Inductivo (<span class="math inline">\(Q>0\)</span>)</figcaption>
 </figure>
 </div>
@@ -170,10 +170,16 @@ Table 6.1: Resumen de potencias por componente.
 f.d.p. = \cos \varphi = \frac{P}{S}
 \]</span></p>
 <ul>
-<li><strong><span class="math inline">\(\cos \varphi = 1\)</span>:</strong> Toda la potencia es útil (<span class="math inline">\(S=P\)</span>). Caso ideal (Resistivo puro).</li>
-<li><strong><span class="math inline">\(\cos \varphi < 1\)</span>:</strong> los elementos reactivos intercambian energía con la fuente sin producir trabajo neto; esa circulación aumenta la intensidad, las pérdidas y el dimensionamiento de la instalación.</li>
+<li><strong><span class="math inline">\(\cos \varphi = 1\)</span>:</strong> Toda la potencia aparente es activa (<span class="math inline">\(S=P\)</span>). Caso ideal (Resistivo puro).</li>
+<li><strong><span class="math inline">\(\cos \varphi < 1\)</span>:</strong> la bobina y el condensador intercambian energía con la red sin producir trabajo. Por eso pasa más corriente por los cables, se calientan más y hay que ponerlos más gruesos.</li>
 </ul>
 <p>Las instalaciones con motores y transformadores suelen tener carácter inductivo. El valor concreto del factor de potencia depende de sus cargas y condiciones de funcionamiento.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
+<p><a href="../content/resources/foto_placa_motor.jpg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Placa metálica atornillada a un motor. Se lee 380 V, 10/28 A, 4,8/14 kW, cos φ 0,87/0,88 y 50 Hz." class="img-fluid figure-img" src="../content/resources/foto_placa_motor.jpg" style="width:100%;max-width:560px"/></a></p>
+<figcaption>Placa de un motor trifásico de dos velocidades; por eso lleva dos valores de casi todos los datos. Busca el cos φ: 0,87 y 0,88. Foto: Rotkaeppchen68, <a href="https://commons.wikimedia.org/wiki/File:Typenschild_eines_Drehstromasynchronmotors.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>, recortada. <a href="../content/resources/foto_placa_motor.jpg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
+</div>
 </section>
 
 
@@ -196,7 +202,7 @@ f.d.p. = \cos \varphi = \frac{P}{S}
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/triangulo_potencias_ejemplo.png" style="width:80.0%"/></p>
+<p><img alt="Triángulo del motor del ejemplo: P = 920 W en horizontal, Q = 690 var hacia arriba y S = 1150 VA como hipotenusa." class="img-fluid figure-img" src="../content/resources/triangulo_potencias_ejemplo.png" style="width:80.0%"/></p>
 <figcaption>Triángulo del Motor</figcaption>
 </figure>
 </div>
@@ -207,6 +213,12 @@ f.d.p. = \cos \varphi = \frac{P}{S}
 <p>S = 500 VA; cos φ = 0,60. Es capacitivo porque Q &lt; 0.</p>
 </details></div><section id="varias-cargas"><h2>Varias cargas en la misma instalación</h2>
 <p>Una instalación real tiene varias cargas conectadas en paralelo a la misma línea: lámparas, estufas, motores. Para hallar la potencia total no hace falta resolver el circuito: la <strong>potencia activa total</strong> es la suma de las potencias activas de cada carga, y la <strong>reactiva total</strong>, la suma de las reactivas, cada una con su signo (positiva si la carga es inductiva, negativa si es capacitiva). La aparente total <strong>no</strong> es la suma de las aparentes: se calcula con el triángulo, a partir de P y Q totales. Con ella salen el factor de potencia de la instalación y la intensidad que circula por los cables que llegan a ella, I = S/U.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
+<p><a href="../content/resources/taller_estufa_taladro.jpg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Taladro de columna sobre un banco y estufa eléctrica encendida en el suelo, enchufados a la misma toma doble de la pared." class="img-fluid figure-img" src="../content/resources/taller_estufa_taladro.jpg" style="width:100%;max-width:640px"/></a></p>
+<figcaption>Una estufa y un taladro en la misma línea: una resistencia y un motor, como en el ejemplo. Imagen generada con IA (Gemini) y revisada por mí. <a href="../content/resources/taller_estufa_taladro.jpg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
+</div>
 <div class="bloque bloque-resuelto"><p class="bloque-titulo">Ejemplo: una estufa y un motor</p>
 <p>A una línea de 230 V se conectan una estufa de 1000 W (cos φ = 1) y un motor de 2000 VA con cos φ = 0,6 inductivo.</p>
 <ul>
@@ -216,10 +228,10 @@ f.d.p. = \cos \varphi = \frac{P}{S}
 <li>Factor de potencia de la instalación: cos φ = 2200/2720 ≈ 0,81 inductivo. Intensidad: I = 2720/230 ≈ 11,8 A.</li>
 </ul>
 </div></section><section id="completar-problemas"><h2>Completa las potencias de los problemas que ya empezaste</h2>
-<p>No son ejercicios nuevos: recupera los resultados corregidos de los problemas 2 y 10. No repitas sus cálculos de corrientes y tensiones. Además de P = U·I·cos φ y Q = U·I·sen φ, puedes calcular las potencias componente a componente: en un circuito serie, P = I²·R y Q = I²·X, con X = Xₗ − X꜀; en uno paralelo, P = U·Iᵣ y Q = U·(Iₗ − I꜀).</p><div class="bloque bloque-actividad"><p class="bloque-titulo">Problema 2: termina el apartado d)</p><p>Usa I y φ para calcular P, Q y S. Dibuja el triángulo y justifica el signo de Q. Contrasta P = I²R con P = UI cos φ.</p></div><div class="bloque bloque-actividad"><p class="bloque-titulo">Problema 10: termina b) y c)</p><p>Usa las corrientes de rama y la corriente total: calcula el factor de potencia y P, Q y S. Toma φ = −φᵢ. El apartado d) sigue siendo «Para ampliar».</p></div>
+<p>No son ejercicios nuevos: recupera los resultados corregidos de los problemas 2 y 10 de la <a href="../html/problemas-de-corriente-alterna.html">página de problemas</a>. No repitas sus cálculos de corrientes y tensiones. Además de P = U·I·cos φ y Q = U·I·sen φ, puedes calcular las potencias componente a componente: en un circuito serie, P = I²·R y Q = I²·X, con X = Xₗ − X꜀; en uno paralelo, P = U·Iᵣ y Q = U·(Iₗ − I꜀).</p><div class="bloque bloque-actividad"><p class="bloque-titulo">Problema 2: termina el apartado d)</p><p>Usa I y φ para calcular P, Q y S. Dibuja el triángulo y justifica el signo de Q. Contrasta P = I²R con P = UI cos φ.</p></div><div class="bloque bloque-actividad"><p class="bloque-titulo">Problema 10: termina b) y c)</p><p>Usa las corrientes de rama y la corriente total: calcula el factor de potencia y P, Q y S. Toma φ = −φᵢ. El apartado d) sigue siendo «Para ampliar».</p></div>
 </section>
 <section id="compensar-motor"><h2>Reducir la intensidad de línea</h2>
-<p>Recuerda: P es potencia activa; Q, reactiva; S = √(P² + Q²) y cos φ = P/S. La compensación cambia Q, no el trabajo que realiza la carga.</p><section class="level3 unnumbered" id="por-qué-el-consumo-es-inductivo">
+<p>Ahora viene el problema con el que empezó la unidad. Primero verás por qué un motor pide más corriente de la que aprovecha, y después cómo se arregla con un condensador.</p><section class="level3 unnumbered" id="por-qué-el-consumo-es-inductivo">
 <h3 class="unnumbered">¿Por qué el consumo es Inductivo?</h3>
 <p>La razón son las <strong>Máquinas Eléctricas</strong>. Tanto los <strong>motores</strong> (bombas, ventiladores, cintas transportadoras) como los <strong>transformadores</strong> funcionan basados en campos magnéticos. Para crear estos campos magnéticos, necesitan absorber corriente reactiva de la red para magnetizar sus bobinas.</p>
 </section><section class="level3 unnumbered" id="por-qué-es-necesario-corregirlo">
@@ -228,17 +240,23 @@ f.d.p. = \cos \varphi = \frac{P}{S}
 <p><span class="math display">\[
 I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
 \]</span></p>
-<p>Si el <span class="math inline">\(\cos \varphi\)</span> es bajo, la intensidad total (<span class="math inline">\(I\)</span>), que es la que circula por la línea (los cables que llevan la corriente desde la red hasta la instalación) y por eso se llama también <strong>intensidad de línea</strong>, se dispara para mantener la misma potencia útil (<span class="math inline">\(P\)</span>). Esto provoca:</p>
+<p>Si el <span class="math inline">\(\cos \varphi\)</span> es bajo, la intensidad total (<span class="math inline">\(I\)</span>), que es la que circula por la línea (los cables que llevan la corriente desde la red hasta la instalación) y por eso se llama también <strong>intensidad de línea</strong>, se dispara para mantener la misma potencia activa (<span class="math inline">\(P\)</span>). Esto provoca:</p>
 <div style="margin-top: -1em;">
 </div>
 <ol type="1">
 <li><strong>Pérdidas de energía:</strong> Más corriente calienta más los cables (efecto Joule).</li>
 <li><strong>Sobredimensionamiento:</strong> Se necesitan transformadores y cables más gruesos.</li>
-<li><strong>Penalizaciones económicas:</strong> Algunos problemas fijan un umbral tarifario o técnico —por ejemplo, 0,95— como condición del enunciado. Ese valor se usa solo cuando el problema lo indique; no es una regla universal.</li>
+<li><strong>Penalizaciones económicas:</strong> Si una empresa tiene el factor de potencia bajo, la compañía eléctrica puede cobrarle un recargo, porque tiene que enviarle más corriente para el mismo trabajo. El valor mínimo depende de la tarifa: si un problema trata de ese recargo, te lo dará el enunciado.</li>
 </ol>
 </section><section class="level3 unnumbered" id="cómo-se-corrige-compensación">
 <h2>Compensación del factor de potencia</h2>
 <p>La solución consiste en instalar elementos que generen la potencia reactiva que los motores necesitan, para no tener que pedirla a la red eléctrica. El elemento ideal es el <strong>Condensador</strong> (Batería de Condensadores).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
+<p><a href="../content/resources/foto_bateria_condensadores.jpg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Armario eléctrico abierto, con fusibles y contactores arriba y seis condensadores cilíndricos de aluminio abajo." class="img-fluid figure-img" src="../content/resources/foto_bateria_condensadores.jpg" style="width:100%;max-width:400px"/></a></p>
+<figcaption>Batería de condensadores de una instalación: los seis cilindros de abajo son los condensadores. Foto: Diegopd, <a href="https://commons.wikimedia.org/wiki/File:Rifasamento.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>, dominio público. <a href="../content/resources/foto_bateria_condensadores.jpg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
+</div>
 <ul>
 <li>Los motores <strong>absorben</strong> <span class="math inline">\(Q\)</span> (Inductiva, hacia arriba).</li>
 <li>Los condensadores <strong>ceden</strong> <span class="math inline">\(Q\)</span> (Capacitiva, hacia abajo).</li>
@@ -249,7 +267,7 @@ I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/triangulo_compensacion.png" style="width:90.0%"/></p>
+<p><img alt="Dos triángulos de potencias con la misma base P. El inicial tiene altura Q inicial, hipotenusa S inicial y ángulo φ₁; el final, altura Q final, hipotenusa S final y ángulo φ₂. La flecha Q꜀ de los condensadores baja desde Q inicial hasta Q final." class="img-fluid figure-img" src="../content/resources/triangulo_compensacion.png" style="width:90.0%"/></p>
 <figcaption>Efecto de la Compensación</figcaption>
 </figure>
 </div>
@@ -288,15 +306,15 @@ I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
 <li><strong>Di qué va a pasar, y por qué.</strong> Al poner el condensador, ¿suben, bajan o se quedan igual la potencia reactiva, el factor de potencia, la potencia aparente, la intensidad de línea y la potencia activa? Escribe una razón para cada una. Después calcula qué intensidad pide ahora tu motor, I₁, y en qué proporción tiene que bajar, I₂/I₁, para quedarse en la máxima de la línea.</li>
 <li><strong>Calcula el condensador.</strong> Primero averigua qué cos φ necesitas para que la intensidad sea justo la máxima de tu línea. Con ese cos φ, calcula Q꜀ y C. Así sale el condensador más pequeño que cumple. En cada cálculo escribe la fórmula, los números y la unidad.</li>
 <li><strong>Pruébalo.</strong> Con tus datos solo puedes hacer tres pruebas, así que calcula antes de probar. Escribe en el corrector la capacidad que has calculado, en μF, y pulsa «Probar mi C». Anota el cos φ, Q y la intensidad de línea, sin condensador y con él.</li>
-<li><strong>Compara.</strong> ¿Sale el cos φ que habías calculado? ¿La intensidad se queda en la máxima de tu línea? Di de cuánto es la diferencia y de qué paso de tu cálculo viene, y compruébalo. Si no cumple, busca el fallo, corrígelo y haz otra prueba.</li>
+<li><strong>Compara.</strong> ¿Sale el cos φ que habías calculado? ¿La intensidad se queda en la máxima de tu línea? Di de cuánto es la diferencia, aunque sea cero, y de dónde sale, o por qué no la hay, y demuéstralo con números. Si no cumple, o si no sale el cos φ que habías calculado, busca el fallo. No borres el cálculo que tenías: déjalo, escribe al lado qué fallaba y el cálculo corregido, y haz otra prueba.</li>
 <li><strong>Pega tu registro.</strong> Pulsa «Copiar mi registro» en el corrector y pega el texto en la plantilla, sin cambiar nada y como texto, no como captura. Lleva tus pruebas con su hora y un código de control que deja de cuadrar si se cambia algo.</li>
-<li><strong>Explica</strong> con tus palabras por qué por los cables pasa menos corriente si el motor sigue haciendo el mismo trabajo. Y calcula, con tus intensidades, en qué proporción bajan las pérdidas por calor en los cables, que son I² por la resistencia de la línea.</li>
+<li><strong>Explica</strong> con tus palabras por qué por los cables pasa menos corriente si el motor sigue haciendo el mismo trabajo. Calcula, con tus intensidades, en qué proporción bajan las pérdidas por calor en los cables, que son I² por la resistencia de la línea. Y di qué le pasaría a la intensidad si pusieras un condensador mayor que el tuyo, y luego otro mayor todavía: razónalo con el triángulo de potencias y con algún número de tu motor. Para explorar, usa el corrector con los datos del ejemplo, que no gasta tus pruebas.</li>
 <li><strong>Entrega.</strong> Descarga la plantilla en PDF con el nombre <strong>miniinforme_fdp.pdf</strong> y súbela en Moodle a la tarea <strong>Práctica · Corrección del factor de potencia</strong>. No hacen falta capturas de pantalla.</li>
 </ol>
 </div>
 </section><div class="exe-fx exe-accordion">
 <h2>Por si quieres practicar más</h2>
-<div class="bloque bloque-nota"><p class="bloque-titulo">Más ejercicios</p><p><strong>Para practicar más:</strong> ejercicios 1–3 y 9. <strong>Para ampliar:</strong> ejercicios 4–7: asociaciones mixtas, formalismo complejo y resonancia serie.</p></div>
+<div class="bloque bloque-nota"><p class="bloque-titulo">Más ejercicios</p><p><strong>Para practicar más:</strong> ejercicios 1–3 y 8. <strong>Para ampliar:</strong> ejercicios 4–7: asociaciones mixtas, formalismo complejo y resonancia serie.</p></div>
 <section class="level2" data-number="6.4" id="ejercicios-propuestos">
 
 <div class="bloque bloque-actividad"><p class="bloque-titulo">📝 Practica tú mismo</p>
@@ -308,7 +326,7 @@ I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
 <p><strong>2.</strong> Un condensador de <span class="math inline">\(C=100\ \mu\text{F}\)</span> se conecta a <span class="math inline">\(230\ \text{V}\)</span> / <span class="math inline">\(50\ \text{Hz}\)</span>.<br/>
        <strong>a)</strong> Calcula la reactancia <span class="math inline">\(X_C\)</span> y la potencia reactiva <span class="math inline">\(Q\)</span>.<br/>
        <strong>b)</strong> ¿Absorbe o cede potencia reactiva?</p>
-<p><em>Soluciones:</em> <span class="math inline">\(X_C=31,83\ \Omega\)</span>; <span class="math inline">\(Q = -1661\ \text{var}\)</span>; Cede reactiva (Capacitivo).</p>
+<p><em>Soluciones:</em> <span class="math inline">\(X_C=31,83\ \Omega\)</span>; <span class="math inline">\(Q = -1662\ \text{var}\)</span>; Cede reactiva (Capacitivo).</p>
 <hr/>
 <p><strong>3.</strong> Una instalación consume una potencia activa <span class="math inline">\(P=3000\ \text{W}\)</span> y una reactiva inductiva <span class="math inline">\(Q=4000\ \text{var}\)</span>.<br/>
        <strong>a)</strong> Calcula la potencia aparente total.<br/>
@@ -323,10 +341,10 @@ I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
 <p><strong>Datos:</strong> <span class="math inline">\(X_{C2}=10\ \Omega\)</span>; <span class="math inline">\(X_{C1} = X_L = R = 5\ \Omega\)</span>; <span class="math inline">\(E = 50\ \text{V}\)</span>.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejercicio_potencia4.png" width="400"/></p>
+<p><img alt="Generador E con tres ramas en paralelo: C₁ en serie con R, por donde va I₁; C₂ solo, por donde va I₂; y L en serie con R, por donde va I₃." class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejercicio_potencia4.png" width="400"/></p>
 </figure>
 </div>
-<p><strong>Soluciones:</strong> <strong>a)</strong> <span class="math inline">\(\vec{I}_{\text{Rama1}} = 5 \sqrt{2}\angle 45^\circ\ \text{A}\)</span>; <span class="math inline">\(\quad \vec{I}_{\text{Rama2}} = 5\angle 90^\circ\ \text{A}\)</span>;<span class="math inline">\(\vec{I}_{\text{Rama3}} = 5 \sqrt{2}\angle(-45^\circ)\ \text{A}\)</span>; <strong>b)</strong> <span class="math inline">\(\vec{Z}_{eq} = 4 + 2\mathrm{j}\ \Omega\)</span> (<span class="math inline">\(2 \sqrt{5}\angle 26,56^\circ\ \Omega\)</span>). <strong>c)</strong> <span class="math inline">\(P_T = 500\ \text{W}\)</span>; <span class="math inline">\(\quad Q_T = 250\ \text{var}\)</span> (Inductiva).</p>
+<p><strong>Soluciones:</strong> <strong>a)</strong> <span class="math inline">\(\vec{I}_{\text{Rama1}} = 5 \sqrt{2}\angle 45^\circ\ \text{A}\)</span>; <span class="math inline">\(\quad \vec{I}_{\text{Rama2}} = 5\angle 90^\circ\ \text{A}\)</span>;<span class="math inline">\(\vec{I}_{\text{Rama3}} = 5 \sqrt{2}\angle(-45^\circ)\ \text{A}\)</span>; <strong>b)</strong> <span class="math inline">\(\vec{Z}_{eq} = 4 - 2\mathrm{j}\ \Omega\)</span> (<span class="math inline">\(2 \sqrt{5}\angle(-26,57^\circ)\ \Omega\)</span>). <strong>c)</strong> <span class="math inline">\(P_T = 500\ \text{W}\)</span>; <span class="math inline">\(\quad Q_T = -250\ \text{var}\)</span> (Capacitiva).</p>
 <hr/>
 <p><strong>5.</strong> En el circuito de la figura se muestra un circuito de corriente alterna en el que las indicaciones de los aparatos de medida, supuestos ideales, son las siguientes:</p>
 <ul>
@@ -337,10 +355,10 @@ I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
 <p>Hallar <span class="math inline">\(\vec{Z}\)</span>, <span class="math inline">\(R\)</span>, <span class="math inline">\(X\)</span> y <span class="math inline">\(\vec{U}_s\)</span>, tomando <span class="math inline">\(\vec{I}\)</span> como origen de fases.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejercicio_potencia5.png" style="width:60.0%"/></p>
+<p><img alt="Fuente Uₛ en serie con una impedancia 1 + j y con la carga Z = R + jX. El amperímetro mide la corriente de la carga, el voltímetro la tensión en la carga y el vatímetro su potencia." class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejercicio_potencia5.png" style="width:60.0%"/></p>
 </figure>
 </div>
-<p><strong>Soluciones:</strong> <strong>Impedancia:</strong> <span class="math inline">\(\vec{Z} = 3 + \mathrm{j}4\ \Omega\)</span> (<span class="math inline">\(5\angle 53,13^\circ\ \Omega\)</span>). <strong>Componentes:</strong> <span class="math inline">\(R = 3\ \Omega\)</span>; <span class="math inline">\(\quad X = 4\ \Omega\)</span>. <strong>Tensión fuente:</strong> <span class="math inline">\(\vec{U}_s = 80 + 100\mathrm{j}\ \text{V}\)</span> (<span class="math inline">\(128\angle 51,31^\circ\ \text{V}\)</span>).</p>
+<p><strong>Soluciones:</strong> <strong>Impedancia:</strong> <span class="math inline">\(\vec{Z} = 3 + \mathrm{j}4\ \Omega\)</span> (<span class="math inline">\(5\angle 53,13^\circ\ \Omega\)</span>). <strong>Componentes:</strong> <span class="math inline">\(R = 3\ \Omega\)</span>; <span class="math inline">\(\quad X = 4\ \Omega\)</span>. <strong>Tensión fuente:</strong> <span class="math inline">\(\vec{U}_s = 80 + 100\mathrm{j}\ \text{V}\)</span> (<span class="math inline">\(128\angle 51,34^\circ\ \text{V}\)</span>).</p>
 <hr/>
 <p><strong>6.</strong> El circuito de la figura se alimenta con una fuente de tensión de valor eficaz <span class="math inline">\(220\text{V}/50\text{Hz}\)</span>. Se pide:<br/>
     <strong>a)</strong> Calcular el valor de la lectura del amperímetro A.<br/>
@@ -348,7 +366,7 @@ I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
     <strong>c)</strong> Calcular las potencias totales consumidas en el circuito y representar el triángulo de potencias.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejercicio_potencia6.png" style="width:60.0%"/></p>
+<p><img alt="Generador en serie con el amperímetro A y una resistencia de 22 Ω, seguidos del paralelo de una bobina de 70 mH y un condensador de X꜀ = 11 Ω; el voltímetro V mide la tensión de ese paralelo." class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejercicio_potencia6.png" style="width:60.0%"/></p>
 </figure>
 </div>
 <p><strong>Soluciones:</strong> <strong>a)</strong> Lectura A <span class="math inline">\(= 5 \sqrt{2}\ \text{A}\)</span>. <strong>b)</strong> Lectura V <span class="math inline">\(= 155,56\ \text{V}\)</span>. <strong>c)</strong> <span class="math inline">\(P = 1100\ \text{W}\)</span>; <span class="math inline">\(\quad Q = -1100\ \text{var}\)</span>; <span class="math inline">\(\quad S = 1555,63\ \text{VA}\)</span>.</p>
@@ -356,18 +374,16 @@ I = \frac{S}{U} = \frac{P}{U \cdot \cos \varphi}
 <p><strong>7.</strong> En el circuito de la figura se sabe que los elementos R-L constituyen una carga que absorbe <span class="math inline">\(2000\ \text{W}\)</span> con el factor de potencia 0,5 si se cortocircuita el condensador C. Si la tensión de la fuente es de <span class="math inline">\(220\ \text{V}/50\text{Hz}\)</span>, calcula el valor que debe tener el condensador para que el factor de potencia del conjunto R-L-C sea unitario.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejercicio_potencia7.png" width="400"/></p>
+<p><img alt="Generador en serie con una carga formada por R y L, rodeada con línea discontinua, y con un condensador C." class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejercicio_potencia7.png" width="400"/></p>
 </figure>
 </div>
-<p><strong>Solución: <span class="math inline">\(C = 227,8\ \mu\text{F}\)</span>.</strong></p>
+<p><strong>Solución: <span class="math inline">\(C = 303,8\ \mu\text{F}\)</span>.</strong></p>
 <hr/>
-<p><strong>8. Corrección del factor de potencia de un motor.</strong> Este ejercicio se ha trasladado al ejemplo paso a paso de compensación; consúltalo allí.</p>
-<hr/>
-<p><strong>9.</strong> Una carga de corriente alterna monofásica de <span class="math inline">\(50\ \text{Hz}\)</span> es alimentada a una tensión de <span class="math inline">\(220\ \text{V}\)</span> (valor eficaz). Sabiendo que la potencia aparente absorbida por dicha carga es de <span class="math inline">\(20\ \text{kVA}\)</span>, con <span class="math inline">\(\cos \varphi = 0,8\)</span> inductivo, se pide:</p>
+<p><strong>8.</strong> Una carga de corriente alterna monofásica de <span class="math inline">\(50\ \text{Hz}\)</span> es alimentada a una tensión de <span class="math inline">\(220\ \text{V}\)</span> (valor eficaz). Sabiendo que la potencia aparente absorbida por dicha carga es de <span class="math inline">\(20\ \text{kVA}\)</span>, con <span class="math inline">\(\cos \varphi = 0,8\)</span> inductivo, se pide:</p>
 <p>    <strong>a)</strong> Las potencias activa y reactiva consumidas por la carga.<br/>
     <strong>b)</strong> La impedancia de la carga (módulo y ángulo).<br/>
     <strong>c)</strong> El condensador que conectado en paralelo con la carga hace que el factor de potencia de la instalación sea <span class="math inline">\(0,95\)</span> inductivo.</p>
-<p><strong>Soluciones:</strong> <strong>a)</strong> <span class="math inline">\(P = 16\ \text{kW}\)</span>; <span class="math inline">\(\quad Q = 12\ \text{kvar}\)</span>. <strong>b)</strong> <span class="math inline">\(\vec{Z} = 1,936 + \mathrm{j}1,452\ \Omega\)</span> (<span class="math inline">\(2,42 \angle 36,87^\circ\ \Omega\)</span>). <strong>c)</strong> <span class="math inline">\(Q_C = 6740,8\ \text{var} \Rightarrow C = 443,3\ \mu\text{F}\)</span>.</p>
+<p><strong>Soluciones:</strong> <strong>a)</strong> <span class="math inline">\(P = 16\ \text{kW}\)</span>; <span class="math inline">\(\quad Q = 12\ \text{kvar}\)</span>. <strong>b)</strong> <span class="math inline">\(\vec{Z} = 1,936 + \mathrm{j}1,452\ \Omega\)</span> (<span class="math inline">\(2,42 \angle 36,87^\circ\ \Omega\)</span>). <strong>c)</strong> <span class="math inline">\(Q_C = 6741,1\ \text{var} \Rightarrow C = 443,3\ \mu\text{F}\)</span>.</p>
 </div>
 </section>
 </div>

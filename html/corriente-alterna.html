@@ -51,7 +51,7 @@
 <div id="20260707010353IDEV001" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260707010353IDEV001&quot;}">
 <style class="chrome-sda">.exe-content{--chrome:#943d48;--chrome-osc:#752933;--chrome-tinte:#f8eff0;--chrome-linea:#e4c8cc}</style><p>La <strong>corriente continua (CC)</strong> mantiene el sentido de circulación; su valor puede ser constante. La <strong>corriente alterna (CA)</strong> cambia de sentido periódicamente. Aquí estudiaremos señales sinusoidales, simétricas respecto a cero.</p><p>Un ciclo incluye un tramo positivo y otro negativo. A <strong>50 Hz</strong> se completan <strong>50 ciclos por segundo</strong>, no 50 cambios de sentido.</p><div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/ca.png" width="400"/></p>
+<p><img alt="Gráfica de la intensidad frente al tiempo: la onda sube hasta el máximo I₀, baja hasta el mínimo del mismo valor y se repite." class="img-fluid figure-img" src="../content/resources/ca.png" width="400"/></p>
 <figcaption>Gráfica de corriente alterna</figcaption>
 </figure>
 </div>
@@ -73,7 +73,7 @@
 <p>En la gráfica siguiente, el eje horizontal es el tiempo, en milisegundos, y el vertical, el valor de la señal. Para leerla, busca el punto más alto (la amplitud) y mide el tiempo entre dos puntos equivalentes, por ejemplo dos máximos seguidos (el periodo); con el periodo ya puedes calcular la frecuencia y la pulsación.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejemploSinusoidal.png" style="width:100%;max-width:700px"/></p>
+<p><img alt="Onda sinusoidal frente al tiempo en milisegundos. Corta el eje subiendo en −2,5 ms, llega a la marca 5 en 2,5 ms, corta el eje bajando en 7,5 ms, llega a la marca −5 en 12,5 ms y vuelve a la marca 5 en 22,5 ms." class="img-fluid quarto-figure quarto-figure-center figure-img" src="../content/resources/ejemploSinusoidal.png" style="width:100%;max-width:700px"/></p>
 </figure>
 </div><details><summary>Ver la lectura paso a paso</summary>
 <div class="bloque bloque-resuelto"><p class="bloque-titulo">Ejemplo paso a paso: leer una onda</p>
@@ -86,22 +86,29 @@
 
 </ul>
 </div>
-</details><div class="bloque bloque-actividad" id="lectura-grafica"><p class="bloque-titulo">Ahora inténtalo: magnitudes de una gráfica</p><p>En la gráfica anterior, lee el máximo y el mínimo, calcula el valor pico a pico (la distancia entre el máximo y el mínimo) y mide el tiempo entre dos máximos consecutivos. Obtén la frecuencia. La ordenada es una magnitud genérica sin unidad indicada; no le asignes voltios ni amperios.</p><details><summary>Comprobar</summary>
-<p>Máximo: +5; mínimo: −5; pico a pico: 10 unidades de la ordenada. T = 20 ms = 0,020 s; f = 1/0,020 = 50 Hz.</p>
+</details><div class="bloque bloque-actividad" id="lectura-grafica"><p class="bloque-titulo">Ahora inténtalo: magnitudes de una gráfica</p><p>En la gráfica anterior, lee el máximo y el mínimo, calcula el valor pico a pico (la distancia entre el máximo y el mínimo) y mide el tiempo entre dos máximos consecutivos. Obtén la frecuencia. El eje vertical no tiene unidad: no escribas voltios ni amperios.</p><details><summary>Comprobar</summary>
+<p>Máximo: +5; mínimo: −5; pico a pico: 10. T = 20 ms = 0,020 s; f = 1/0,020 = 50 Hz.</p>
 </details></div><div class="bloque bloque-actividad" id="relaciones-tfw"><p class="bloque-titulo">Ahora inténtalo: relacionar T, f y ω</p><p>Una señal tiene un periodo de 2,5 ms. Expresa T en segundos y calcula f en Hz y kHz, y ω en rad/s. Después obtén el periodo de una señal de 0,20 kHz.</p><details><summary>Comprobar</summary>
 <p class="formula-bloque">\[T=2,5\cdot10^{-3}\ \mathrm{s};\quad f=400\ \mathrm{Hz}=0,40\ \mathrm{kHz};\quad\omega=800\pi\ \mathrm{rad/s}\]</p><p>Para 0,20 kHz = 200 Hz: T = 0,005 s = 5 ms.</p>
 </details></div><div class="bloque bloque-actividad"><p class="bloque-titulo">Comprueba que lo tienes</p><p>Si se duplica la frecuencia, ¿qué ocurre con el periodo y la pulsación?</p><details><summary>Comprobar</summary>
 <p>El periodo se reduce a la mitad y la pulsación se duplica.</p>
 </details></div>
 </section><details class="ampliacion"><summary>Por si quieres aprender más: generación y transmisión</summary>
-<p>La corriente alterna es producida por <strong>inducción</strong> en una espira o solenoide de <span class="math inline">\(N\)</span> espiras que gira en el interior de un campo magnético con velocidad angular <span class="math inline">\(\omega\)</span>. La máquina que genera esta corriente se denomina <strong>alternador</strong>. Los símbolos que se suelen utilizar para representar un alternador en un circuito son los siguientes:</p>
+<p>La corriente alterna es producida por <strong>inducción</strong> en una espira o solenoide de <span class="math inline">\(N\)</span> espiras que gira en el interior de un campo magnético con velocidad angular <span class="math inline">\(\omega\)</span>. La máquina que genera esta corriente se denomina <strong>alternador</strong>.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/simb-fuenteCA.png" width="348"/></p>
+<p><a href="../content/resources/espira_onda.svg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Cinco posiciones de una espira durante una vuelta entre los polos norte y sur de un imán y, debajo, la onda de tensión. La tensión vale cero cuando la espira está en vertical, perpendicular al campo, y es máxima, en un sentido o en el otro, cuando está en horizontal, paralela al campo." class="img-fluid figure-img" src="../content/resources/espira_onda.svg" style="width:100%;max-width:700px"/></a></p>
+<figcaption>Una vuelta de la espira dibuja un ciclo completo de la onda. La espira se ve de canto; el punto naranja marca siempre el mismo lado. <a href="../content/resources/espira_onda.svg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
+</div>
+<p>Los símbolos que se suelen utilizar para representar un alternador en un circuito son los siguientes:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
+<p><img alt="Tres símbolos de generador de corriente alterna: un círculo atravesado por la línea, con una onda al lado; un círculo con una onda dentro; y ese mismo círculo con un signo más junto a un terminal." class="img-fluid figure-img" src="../content/resources/simb-fuenteCA.png" width="348"/></p>
 <figcaption>Símbolos de generador de CA</figcaption>
 </figure>
 </div>
-<ul><li><strong>Transmisión de energía:</strong> Aunque los electrones apenas se desplazan unas centésimas de milímetro antes de cambiar de sentido (debido a su baja velocidad de deriva), la energía se transmite como una <strong>onda electromagnética</strong> a velocidades cercanas a la de la luz, de forma similar a como se propagan las ondas sonoras en el aire.</li></ul>
+<ul><li><strong>Transmisión de energía:</strong> Aunque los electrones apenas se desplazan unas milésimas de milímetro, o menos, antes de cambiar de sentido (debido a su baja velocidad de deriva), la energía se transmite como una <strong>onda electromagnética</strong> a velocidades cercanas a la de la luz, de forma similar a como se propagan las ondas sonoras en el aire.</li></ul>
 </details>
 </div>
 </div>

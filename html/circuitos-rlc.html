@@ -55,7 +55,27 @@
 <h2>Serie</h2>
 <section class="level2" data-number="5.1" id="circuito-rlc-serie">
 <h3 class="" data-number="5.1">Circuito RLC serie</h3>
-<p>En un circuito RLC serie, la resistencia, la bobina y el condensador están uno detrás de otro, así que por los tres circula la <strong>misma intensidad</strong> I. Cada uno tiene su tensión: Uᵣ = I·R, en fase con I; Uₗ = I·Xₗ, adelantada 90°; y U꜀ = I·X꜀, retrasada 90°. Como Uₗ y U꜀ apuntan en sentidos opuestos (míralo en el diagrama de tensiones de más abajo), se restan: el circuito se comporta como una resistencia R con una sola reactancia, X = Xₗ − X꜀, y con ella se usa el triángulo de impedancias. Por ejemplo, con Xₗ = 50 Ω y X꜀ = 20 Ω queda X = 30 Ω, positiva: el circuito es inductivo. Si X꜀ fuera mayor que Xₗ, X saldría negativa y el circuito sería capacitivo. El recuadro resume el método.</p>
+<p>En un circuito RLC serie, la resistencia, la bobina y el condensador están uno detrás de otro, así que por los tres circula la <strong>misma intensidad</strong> I. Cada uno tiene su tensión: Uᵣ = I·R, en fase con I; Uₗ = I·Xₗ, adelantada 90°; y U꜀ = I·X꜀, retrasada 90°. Como Uₗ y U꜀ apuntan en sentidos opuestos (míralo en el diagrama de tensiones), se restan (en el dibujo, Uₓ = Uₗ − U꜀): el circuito se comporta como una resistencia R con una sola reactancia, X = Xₗ − X꜀, y con ella se usa el triángulo de impedancias. Por ejemplo, con Xₗ = 50 Ω y X꜀ = 20 Ω queda X = 30 Ω, positiva: el circuito es inductivo. Si X꜀ fuera mayor que Xₗ, X saldría negativa y el circuito sería capacitivo. El recuadro resume el método.</p>
+<div class="quarto-layout-panel" data-layout="[70, 30]">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 70.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
+<p><img alt="Generador de tensión U con una resistencia, una bobina y un condensador en serie; en cada uno se marca su tensión: Uᵣ, Uₗ y U꜀." class="img-fluid figure-img" src="../content/resources/esquema_rlc_serie.png" style="width:100.0%"/></p>
+<figcaption>Esquema RLC</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 30.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
+<p><img alt="Triángulo de tensiones: Uᵣ en horizontal; Uₗ hacia arriba y U꜀, menor, hacia abajo; su diferencia Uₓ es el lado vertical. La tensión total U es la hipotenusa y forma un ángulo φ con Uᵣ." class="img-fluid figure-img" src="../content/resources/tensiones_rlc_fiel.png" style="width:100%;max-width:440px"/></p>
+<figcaption>Diagrama Vectorial de Tensiones</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
 <div class="bloque bloque-teoria"><p class="bloque-titulo">Cómo resolver un RLC serie</p>
 <ol>
 <li><span class="math inline">\(X_L=2\pi fL\)</span> y <span class="math inline">\(X_C=1/(2\pi fC)\)</span>.</li>
@@ -67,27 +87,6 @@
 <div class="bloque bloque-actividad"><p class="bloque-titulo">Comprueba que lo tienes</p>
 <p>Si <span class="math inline">\(X_L=60\ \Omega\)</span> y <span class="math inline">\(X_C=90\ \Omega\)</span>, ¿qué signo tiene <span class="math inline">\(X_L-X_C\)</span> y qué carácter presenta el circuito?</p>
 <details><summary>Comprobar</summary><p><span class="math inline">\(X=-30\ \Omega\)</span>: carácter capacitivo; la intensidad adelanta a la tensión.</p></details>
-</div>
-<p>Uno de los circuitos típicos en corriente alterna es el circuito RLC serie que se muestra en la siguiente figura:</p>
-<div class="quarto-layout-panel" data-layout="[70, 30]">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 70.0%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/esquema_rlc_serie.png" style="width:100.0%"/></p>
-<figcaption>Esquema RLC</figcaption>
-</figure>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 30.0%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/tensiones_rlc_fiel.png" style="width:100.0%"/></p>
-<figcaption>Diagrama Vectorial de Tensiones</figcaption>
-</figure>
-</div>
-</div>
-</div>
 </div>
 <details class="ampliacion"><summary><strong>Para ampliar: deducción fasorial compleja</strong></summary>
 <p>Tomando como <strong>referencia de ángulos la intensidad</strong> <span class="math inline">\((\varphi_I=0^\circ, \vec{I}=I\angle 0^\circ)\)</span> la tensión en cada elemento es:</p>
@@ -128,7 +127,7 @@
 </details>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/impedancias_rlc_fiel.png" style="width:50.0%"/></p>
+<p><img alt="Triángulo de impedancias: R en horizontal; Xₗ hacia arriba y X꜀, menor, hacia abajo; su diferencia X es el lado vertical. Z es la hipotenusa y forma un ángulo φ con R." class="img-fluid figure-img" src="../content/resources/impedancias_rlc_fiel.png" style="width:100%;max-width:440px"/></p>
 <figcaption>Triángulo de Impedancias</figcaption>
 </figure>
 </div>
@@ -149,18 +148,18 @@ X_C &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot 50 \cdot \frac{1}{2\pi} \c
 <p><strong>2. Cálculo de la Impedancia (<span class="math inline">\(\vec{Z}\)</span>):</strong> Como <span class="math inline">\(X_C > X_L\)</span>, el circuito será capacitivo. Restamos las reactancias (<span class="math inline">\(X = X_L - X_C = 10 - 20 = -10\ \Omega\)</span>).</p>
 <ul>
 
-<li><p><strong>Forma Polar:</strong> Calculamos el módulo y el ángulo con el triángulo de impedancias: <span class="math display">\[|\vec{Z}| = \sqrt{20^2 + (-10)^2} = 22,36\ \Omega\]</span> <span class="math display">\[\varphi = \arctan\left(\frac{-10}{20}\right) = -26,56^\circ\]</span></p></li>
+<li><p><strong>Forma Polar:</strong> Calculamos el módulo y el ángulo con el triángulo de impedancias: <span class="math display">\[|\vec{Z}| = \sqrt{20^2 + (-10)^2} = 22,36\ \Omega\]</span> <span class="math display">\[\varphi = \arctan\left(\frac{-10}{20}\right) = -26,57^\circ\]</span></p></li>
 </ul>
 <div class="quarto-layout-panel" data-layout-ncol="2">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Resultado Impedancia:</strong> <span class="math display">\[\vec{Z} = 22,36 \angle -26,56^\circ\ \Omega\]</span></p>
+<p><strong>Resultado Impedancia:</strong> <span class="math display">\[\vec{Z} = 22,36 \angle -26,57^\circ\ \Omega\]</span></p>
 <p>Como <span class="math inline">\(\varphi < 0\)</span>, confirmamos que la tensión está <strong>retrasada</strong> respecto a la intensidad (comportamiento capacitivo).</p>
 </div>
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/triangulo_ejemplo_serie.png" style="width:90.0%"/></p>
+<p><img alt="Triángulo del ejemplo: R = 20 Ω en horizontal, X = −10 Ω hacia abajo y Z = 22,36 Ω como hipotenusa, con φ = −26,57°." class="img-fluid figure-img" src="../content/resources/triangulo_ejemplo_serie.png" style="width:90.0%"/></p>
 <figcaption>Triángulo de Impedancias</figcaption>
 </figure>
 </div>
@@ -168,8 +167,8 @@ X_C &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot 50 \cdot \frac{1}{2\pi} \c
 </div>
 </div>
 <p><strong>3. Cálculo de la Intensidad (<span class="math inline">\(\vec{I}\)</span>):</strong> Aplicamos la ley de Ohm generalizada, I = U/Z, que es la ley de Ohm con la impedancia en lugar de la resistencia. Tomamos la tensión como referencia de fase (<span class="math inline">\(0^\circ\)</span>):</p>
-<p class="formula-bloque">\[I=\frac{230}{22,36}=10,29\ \mathrm{A};\quad\varphi_I=0^\circ-(-26,56^\circ)=+26,56^\circ\]</p><p>Las tensiones de cada elemento se obtienen con Uᵣ = IR, Uₗ = IXₗ y U꜀ = IX꜀. Sin redondear antes la corriente: Uᵣ ≈ 205,72 V a +26,56°; Uₗ ≈ 102,86 V a +116,56°; U꜀ ≈ 205,72 V a −63,44°. Uᵣ está en fase con I; Uₗ adelanta 90° a I y U꜀ retrasa 90°. Su suma fasorial recupera U = 230 V a 0°.</p>
-<p><span class="math display">\[\boxed{\vec{I} = 10,29 \angle 26,56^\circ\ \text{A}}\]</span></p>
+<p class="formula-bloque">\[I=\frac{230}{22,36}=10,29\ \mathrm{A};\quad\varphi_I=0^\circ-(-26,57^\circ)=+26,57^\circ\]</p><p>Las tensiones de cada elemento se obtienen con Uᵣ = IR, Uₗ = IXₗ y U꜀ = IX꜀. Sin redondear antes la corriente: Uᵣ ≈ 205,72 V a +26,57°; Uₗ ≈ 102,86 V a +116,57°; U꜀ ≈ 205,72 V a −63,43°. Uᵣ está en fase con I; Uₗ adelanta 90° a I y U꜀ retrasa 90°. Su suma fasorial recupera U = 230 V a 0°.</p>
+<p><span class="math display">\[\boxed{\vec{I} = 10,29 \angle 26,57^\circ\ \text{A}}\]</span></p>
 <hr/>
 <p><strong>4. Diagrama Fasorial U-I (Apartado c):</strong> Representamos los fasores resultantes.</p>
 <div class="quarto-layout-panel" data-layout-ncol="2">
@@ -177,15 +176,15 @@ X_C &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot 50 \cdot \frac{1}{2\pi} \c
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <ul>
 <li><strong>Tensión (<span class="math inline">\(\vec{U}\)</span>):</strong> En el eje real (<span class="math inline">\(0^\circ\)</span>).</li>
-<li><strong>Intensidad (<span class="math inline">\(\vec{I}\)</span>):</strong> Girada <span class="math inline">\(+26,56^\circ\)</span>.</li>
+<li><strong>Intensidad (<span class="math inline">\(\vec{I}\)</span>):</strong> Girada <span class="math inline">\(+26,57^\circ\)</span>.</li>
 </ul>
-<p>Como se observa en el diagrama, el fasor de intensidad <span class="math inline">\(\vec{I}\)</span> (azul) está <strong>adelantado</strong> respecto al fasor de tensión <span class="math inline">\(\vec{U}\)</span> (rojo) un ángulo <span class="math inline">\(\varphi_I = +26,56^\circ\)</span>.</p>
+<p>Como se observa en el diagrama, el fasor de intensidad <span class="math inline">\(\vec{I}\)</span> (azul) está <strong>adelantado</strong> respecto al fasor de tensión <span class="math inline">\(\vec{U}\)</span> (rojo) un ángulo <span class="math inline">\(\varphi_I = +26,57^\circ\)</span>.</p>
 <p>Esto confirma el comportamiento <strong>capacitivo</strong> global del circuito.</p>
 </div>
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/fasores_ui_ejercicio.png" style="width:90.0%"/></p>
+<p><img alt="Tensión de 230 V en horizontal e intensidad de 10,29 A girada 26,57° hacia arriba: la intensidad va adelantada." class="img-fluid figure-img" src="../content/resources/fasores_ui_ejercicio.png" style="width:90.0%"/></p>
 <figcaption>Diagrama Fasorial U-I</figcaption>
 </figure>
 </div>
@@ -206,16 +205,13 @@ Disponemos de una resistencia <span class="math inline">\(R=8 \ \Omega\)</span>,
 <h2>Paralelo</h2>
 <section class="level2" data-number="5.2" id="circuito-rlc-paralelo">
 <h3 class="" data-number="5.2">Circuito RLC Paralelo</h3>
-<section id="calculo-corrientes"><h3>Sumar las corrientes de rama</h3>
-<p>La tensión es común a todas las ramas. Tómala como referencia horizontal. Dibuja Iᵣ a 0°, Iₗ hacia abajo e I꜀ hacia arriba. La componente vertical total es I꜀ − Iₗ.</p><div class="marco-formula"><p class="formula-bloque">\[I_R=U/R,\quad I_L=U/X_L,\quad I_C=U/X_C\]</p></div><div class="marco-formula"><p class="formula-bloque">\[I=\sqrt{I_R^2+(I_C-I_L)^2}\]</p></div><p class="formula-bloque">\[\varphi_I=\arctan\!\left(\frac{I_C-I_L}{I_R}\right),\qquad\varphi=-\varphi_I\]</p><p>Como la tensión es la referencia (φᵤ = 0), el desfase del circuito es φ = φᵤ − φᵢ = −φᵢ. Si I꜀ &gt; Iₗ, la corriente adelanta y el conjunto es capacitivo. Si Iₗ &gt; I꜀, retrasa y es inductivo. Usa el signo de las corrientes, no la regla de Xₗ − X꜀ del circuito serie.</p>
-</section>
-<p>De forma análoga al circuito serie, el circuito RLC paralelo es el estándar para analizar componentes conectados a la misma tensión.</p>
+<p>En un circuito RLC paralelo, la resistencia, la bobina y el condensador están conectados a los mismos dos puntos. Por eso los tres tienen la <strong>misma tensión</strong> y cada uno tiene <strong>su corriente</strong>. Es al revés que en serie.</p>
 <div class="quarto-layout-panel" data-layout="[60, 40]">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 60.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/esquema_rlc_paralelo.png" style="width:100.0%"/></p>
+<p><img alt="Generador de tensión U que alimenta en paralelo una resistencia, una bobina y un condensador; la intensidad I se reparte en Iᵣ, Iₗ e I꜀." class="img-fluid figure-img" src="../content/resources/esquema_rlc_paralelo.png" style="width:100.0%"/></p>
 <figcaption>Esquema RLC Paralelo</figcaption>
 </figure>
 </div>
@@ -223,13 +219,16 @@ Disponemos de una resistencia <span class="math inline">\(R=8 \ \Omega\)</span>,
 <div class="quarto-layout-cell" style="flex-basis: 40.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/corrientes_paralelo_fiel.png" style="width:100.0%"/></p>
+<p><img alt="Triángulo de corrientes: Iᵣ en horizontal; I꜀ hacia arriba e Iₗ, menor, hacia abajo; su diferencia es el lado vertical. La intensidad total I es la hipotenusa y forma un ángulo φᵢ con Iᵣ." class="img-fluid figure-img" src="../content/resources/corrientes_paralelo_fiel.png" style="width:100%;max-width:440px"/></p>
 <figcaption>Diagrama Vectorial de Corrientes</figcaption>
 </figure>
 </div>
 </div>
 </div>
 </div>
+<section id="calculo-corrientes"><h3>Sumar las corrientes de rama</h3>
+<p>Para sumar las corrientes, dibuja la tensión en horizontal. La corriente de la resistencia va en la misma dirección. La de la bobina se retrasa 90°: va hacia abajo. La del condensador se adelanta 90°: va hacia arriba. Como las dos tiran en sentidos contrarios, se restan: la parte vertical de la suma es I꜀ − Iₗ (en el dibujo, Iₓ).</p><div class="marco-formula"><p class="formula-bloque">\[I_R=U/R,\quad I_L=U/X_L,\quad I_C=U/X_C\]</p></div><div class="marco-formula"><p class="formula-bloque">\[I=\sqrt{I_R^2+(I_C-I_L)^2}\]</p></div><p class="formula-bloque">\[\varphi_I=\arctan\!\left(\frac{I_C-I_L}{I_R}\right),\qquad\varphi=-\varphi_I\]</p><p>Como la tensión es la referencia (φᵤ = 0), el desfase del circuito es φ = φᵤ − φᵢ = −φᵢ. Si I꜀ &gt; Iₗ, la corriente adelanta y el conjunto es capacitivo. Si Iₗ &gt; I꜀, retrasa y es inductivo. Usa el signo de las corrientes, no la regla de Xₗ − X꜀ del circuito serie.</p>
+</section>
 <details class="ampliacion"><summary><strong>Para ampliar: admitancias y formalismo complejo</strong></summary><p>Tomando como referencia de ángulos la tensión común <span class="math inline">\((\varphi_U=0^\circ, \vec{U}=U\angle 0^\circ)\)</span> la corriente en cada rama es:</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -278,19 +277,19 @@ Disponemos de una resistencia <span class="math inline">\(R=8 \ \Omega\)</span>,
 <p><span class="math display">\[
 \vec{Y} = \frac{1}{R} + \mathrm{j} \cdot \left( \omega \cdot C - \frac{1}{\omega \cdot L} \right)
 \]</span></p>
-<p>En forma polar sería:</p>
+<p>En forma polar sería (su ángulo es el de la corriente, φᵢ, porque la tensión es la referencia):</p>
 <p><span class="math display">\[
-\vec{Y} = |\vec{Y}| \angle \varphi =
+\vec{Y} = |\vec{Y}| \angle \varphi_I =
 \left\{
 \begin{aligned}
 |\vec{Y}| &= \sqrt{G^2 + B^2} = \sqrt{\left(\frac{1}{R}\right)^2 + (B_C - B_L)^2} = \sqrt{\left(\frac{1}{R}\right)^2 + \left( \omega \cdot C - \frac{1}{\omega \cdot L} \right)^2} \\[2ex]
-\varphi &= \arctan\left( \frac{B}{G} \right) = \arctan\left( \frac{B_C - B_L}{G} \right) = \arctan\left( \frac{\omega \cdot C - \frac{1}{\omega \cdot L}}{1/R} \right)
+\varphi_I &= \arctan\left( \frac{B}{G} \right) = \arctan\left( \frac{B_C - B_L}{G} \right) = \arctan\left( \frac{\omega \cdot C - \frac{1}{\omega \cdot L}}{1/R} \right)
 \end{aligned}
 \right.
 \]</span></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/admitancias_paralelo_fiel.png" style="width:50.0%"/></p>
+<p><img alt="Triángulo de admitancias: G en horizontal; B꜀ hacia arriba y Bₗ, menor, hacia abajo; su diferencia B es el lado vertical. Y es la hipotenusa y forma un ángulo φᵢ con G." class="img-fluid figure-img" src="../content/resources/admitancias_paralelo_fiel.png" style="width:100%;max-width:440px"/></p>
 <figcaption>Triángulo de Admitancias</figcaption>
 </figure>
 </div>
@@ -298,12 +297,12 @@ Disponemos de una resistencia <span class="math inline">\(R=8 \ \Omega\)</span>,
 </details>
 <div class="bloque bloque-resuelto" id="ejemplo-paralelo-corrientes"><p class="bloque-titulo">Ejemplo paso a paso: RLC paralelo</p><p>R = 20 Ω, L = 100/π mH, C = 1/(2π) mF, f = 50 Hz y U = 230 V eficaces. Calcula las corrientes de rama, la corriente total, su desfase y la impedancia equivalente.</p><p><strong>1. Reactancias.</strong> Xₗ = 2π·50·(100/π)·10⁻³ = 10 Ω; X꜀ = 1/[2π·50·(1/(2π))·10⁻³] = 20 Ω.</p><p><strong>2. Corrientes.</strong> Iᵣ = 230/20 = 11,5 A a 0°; Iₗ = 230/10 = 23 A a −90°; I꜀ = 230/20 = 11,5 A a +90°.</p><p><strong>3. Suma fasorial.</strong> Componente horizontal: 11,5 A. Componente vertical: 11,5 − 23 = −11,5 A.</p><p class="formula-bloque">\[I=\sqrt{11,5^2+(-11,5)^2}=16,26\ \mathrm{A}\]</p><p class="formula-bloque">\[\varphi_I=\arctan(-11,5/11,5)=-45^\circ\]</p><p><strong>4. Interpretación y comprobación.</strong> La corriente retrasa 45°: el circuito es inductivo. Z = U/I = 230/16,26 ≈ 14,14 Ω y φ = +45°. La corriente total no es 11,5 + 23 + 11,5 A: las componentes reactivas se oponen.</p><div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/triangulo_paralelo_real.png" style="width:90.0%"/></p>
+<p><img alt="Triángulo del ejemplo: Iᵣ = 11,5 A en horizontal, I꜀ − Iₗ = −11,5 A hacia abajo e I = 16,26 A como hipotenusa, con φᵢ = −45°." class="img-fluid figure-img" src="../content/resources/triangulo_paralelo_real.png" style="width:90.0%"/></p>
 <figcaption>Triángulo de Corrientes</figcaption>
 </figure>
 </div><div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/fasorial_paralelo_real.png" style="width:95.0%"/></p>
+<p><img alt="Con la tensión en horizontal: Iᵣ = 11,5 A en la misma dirección, I꜀ = 11,5 A hacia arriba, Iₗ = 23 A hacia abajo y la suma, I = 16,26 A, a −45°." class="img-fluid figure-img" src="../content/resources/fasorial_paralelo_real.png" style="width:95.0%"/></p>
 <figcaption>Diagrama Fasorial Completo</figcaption>
 </figure>
 </div></div><div class="bloque bloque-actividad"><p class="bloque-titulo">Ahora inténtalo: corrientes de rama</p><p>Frecuencia: 50 Hz. Tensiones e intensidades eficaces.</p><p>
@@ -340,7 +339,7 @@ X_C &= 20\ \Omega \Rightarrow B_C = \frac{1}{X_C} = 0,05\ \text{S}
 \vec{I}_C &= \vec{U} \cdot (\mathrm{j}B_C) = 230 \cdot 0,05 \angle 90^\circ = 11,5 \angle 90^\circ\ \text{A} (=11,5\mathrm{j}\ \text{A})
 \end{aligned}
 \]</span></p>
-<p><strong>Cálculo de la Total:</strong> <span class="math inline">\(\vec{I}_T = \vec{I}_R + \vec{I}_L + \vec{I}_C = 11,5 + \mathrm{j}(11,5 - 23) = 11,5 - \mathrm{j}11,5\ \text{A}\)</span>. <span class="math display">\[|\vec{I}_T| = 16,26\ \text{A} \quad ; \quad \varphi = -45^\circ\]</span></p>
+<p><strong>Cálculo de la Total:</strong> <span class="math inline">\(\vec{I}_T = \vec{I}_R + \vec{I}_L + \vec{I}_C = 11,5 + \mathrm{j}(11,5 - 23) = 11,5 - \mathrm{j}11,5\ \text{A}\)</span>. <span class="math display">\[|\vec{I}_T| = 16,26\ \text{A} \quad ; \quad \varphi_I = -45^\circ\]</span></p>
 <div class="quarto-layout-panel" data-layout-ncol="2">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
@@ -378,7 +377,7 @@ X_C &= 20\ \Omega \Rightarrow B_C = \frac{1}{X_C} = 0,05\ \text{S}
 <p><a href="#" onclick="var f=this.closest('.marco').querySelector('iframe'); window.open(f.src + '#' + f.name,'_blank','noopener'); return false;" rel="noopener">Abrir el banco en una pestaña nueva</a></p>
 </div>
 <section id="practica-serie-paralelo"><h2>Resolver un circuito serie y otro paralelo</h2>
-<p>En la <a href="../html/problemas-de-corriente-alterna.html">página de problemas</a>, resuelve estas dos tareas sin consultar primero las soluciones. Conserva los resultados: volverás a utilizarlos al estudiar potencias.</p><div class="bloque bloque-actividad"><p class="bloque-titulo">Circuito serie: Problema 2</p><p>Haz <strong>a), b) y c)</strong>: esquema y v(t); reactancias, impedancia y carácter; corriente común y tensiones de los tres elementos, con sus ángulos. <strong>Deja d), las potencias, para después.</strong></p></div><div class="bloque bloque-actividad"><p class="bloque-titulo">Circuito paralelo: Problema 10</p><p>Haz <strong>a)</strong>, las tres corrientes de rama. <strong>Añade</strong> su suma fasorial: módulo de la corriente total, ángulo respecto a la tensión y carácter del circuito. <strong>Deja b) y c) para potencias.</strong> El apartado d), resonancia, queda en «Para ampliar».</p></div><p>Para corregir, compara primero las reactancias y el signo del desfase; después, los módulos. Si hay un error, señala el primer paso incorrecto y reházlo. No es necesario resolver otros problemas para terminar estas dos tareas.</p>
+<p>En la <a href="../html/problemas-de-corriente-alterna.html">página de problemas</a>, resuelve estas dos tareas sin consultar primero las soluciones. Conserva los resultados: volverás a utilizarlos al estudiar potencias.</p><div class="bloque bloque-actividad"><p class="bloque-titulo">Circuito serie: Problema 2</p><p>Haz los apartados <strong>a, b y c</strong> del problema 2, que está en la página de problemas. Practicas el método del recuadro con números que no salen exactos. En el c, da la tensión de cada elemento con su ángulo. <strong>Deja el d:</strong> es de potencias y lo harás cuando las estudiemos, con estos mismos resultados, así que guárdalos.</p></div><div class="bloque bloque-actividad"><p class="bloque-titulo">Circuito paralelo: Problema 10</p><p>Haz <strong>a)</strong>, las tres corrientes de rama. <strong>Añade</strong> su suma fasorial: módulo de la corriente total, ángulo respecto a la tensión y carácter del circuito. <strong>Deja b) y c) para potencias.</strong> El apartado d), resonancia, queda en «Para ampliar».</p></div><p>Para corregir, compara primero las reactancias y el signo del desfase; después, los módulos. Si hay un error, señala el primer paso incorrecto y reházlo. No es necesario resolver otros problemas para terminar estas dos tareas.</p>
 </section>
 </div>
 </div>
@@ -425,7 +424,7 @@ f_0 = \frac{1}{2 \cdot \pi \cdot \sqrt{L \cdot C}}
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/resonancia_graficas.png" style="width:100.0%"/></p>
+<p><img alt="Dos gráficas frente a la frecuencia. Arriba, Xₗ crece en línea recta, X꜀ disminuye y se cruzan en f₀. Abajo, en un circuito serie, la impedancia tiene su mínimo, igual a R, y la intensidad su máximo en esa misma f₀." class="img-fluid figure-img" src="../content/resources/resonancia_graficas.png" style="width:100.0%"/></p>
 <figcaption>Comportamiento en Frecuencia</figcaption>
 </figure>
 </div>
@@ -447,7 +446,7 @@ f_0 = \frac{1}{2 \cdot \pi \cdot \sqrt{L \cdot C}}
 <div class="quarto-float quarto-figure quarto-figure-center anchored" id="tbl-resonancia-comparativa">
 <figure class="quarto-float quarto-float-tbl figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-resonancia-comparativa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table 5.1: Comparativa de efectos de la resonancia.
+Tabla 5.1: Comparativa de efectos de la resonancia.
 </figcaption>
 <div aria-describedby="tbl-resonancia-comparativa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table tabla-datos">
@@ -485,15 +484,15 @@ Table 5.1: Comparativa de efectos de la resonancia.
 </figure>
 </div>
 <div class="marco marco-nota"><p class="marco-titulo">⚠️ Precaución en el Laboratorio</p>
-<p>En resonancia serie, aunque la fuente sea de solo 10V, ¡la tensión en la bobina o el condensador podría alcanzar cientos de voltios! (<span class="math inline">\(U_L = Q \cdot U_{\text{fuente}}\)</span>). Hay que tener cuidado manipulando los circuitos cerca de <span class="math inline">\(f_0\)</span>.</p>
+<p>En resonancia serie, aunque la fuente sea de solo 10V, ¡la tensión en la bobina o el condensador podría alcanzar cientos de voltios! Hay que tener cuidado manipulando los circuitos cerca de <span class="math inline">\(f_0\)</span>.</p>
 </div>
 <hr/>
-<div class="bloque bloque-actividad"><p class="bloque-titulo">Por si quieres practicar más</p>
+<div class="bloque bloque-actividad"><p class="bloque-titulo">Para ampliar: dos ejercicios con números complejos</p>
 <p>Resuelve los siguientes circuitos considerando una frecuencia de red de <strong>50 Hz</strong> (<span class="math inline">\(\omega = 100\pi \ \text{rad/s}\)</span>).</p>
 <section class="level3 unnumbered" id="circuitos-serie">
 <h3 class="unnumbered">Circuitos Serie</h3>
 
-<p><strong>2. La Bobina Real</strong><br/>
+<p><strong>A. La Bobina Real</strong><br/>
 Una bobina real tiene una resistencia interna de <span class="math inline">\(30 \ \Omega\)</span> y una inductancia de <span class="math inline">\(127,3 \ \text{mH}\)</span> (<span class="math inline">\(L \approx 0,4/\pi \ \text{H}\)</span>). Se conecta en serie con un condensador de <span class="math inline">\(C=50 \ \mu\text{F}\)</span>. El conjunto se alimenta a <span class="math inline">\(230 \ \text{V}\)</span>.<br/>
    <strong>a)</strong> Calcula la impedancia compleja de la bobina (<span class="math inline">\(\vec{Z}_{\text{bobina}}\)</span>) y la del condensador (<span class="math inline">\(\vec{Z}_C\)</span>).<br/>
    <strong>b)</strong> Obtén la impedancia total del circuito y la intensidad.<br/>
@@ -504,7 +503,7 @@ Una bobina real tiene una resistencia interna de <span class="math inline">\(30 
 <section class="level3 unnumbered" id="circuitos-paralelo">
 <h3 class="unnumbered">Circuitos Paralelo</h3>
 
-<p><strong>4. Cálculo por Admitancias</strong><br/>
+<p><strong>B. Cálculo por Admitancias</strong><br/>
 Un circuito paralelo está formado por una conductancia <span class="math inline">\(G=0,03 \ \text{S}\)</span>, una susceptancia inductiva <span class="math inline">\(B_L=0,04 \ \text{S}\)</span> y un condensador cuya reactancia es <span class="math inline">\(X_C=20 \ \Omega\)</span>. La tensión aplicada es de <span class="math inline">\(200 \ \text{V}\)</span>.<br/>
    <strong>a)</strong> Determina la susceptancia del condensador (<span class="math inline">\(B_C\)</span>) en Siemens.<br/>
    <strong>b)</strong> Calcula la admitancia total <span class="math inline">\(\vec{Y}\)</span> en forma binómica y polar.<br/>

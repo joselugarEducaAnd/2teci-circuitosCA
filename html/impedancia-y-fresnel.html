@@ -51,15 +51,15 @@
 </button></header>
 <div class="box-content">
 <div id="20260707010353IDEV004" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260707010353IDEV004&quot;}">
-<style class="chrome-sda">.exe-content{--chrome:#943d48;--chrome-osc:#752933;--chrome-tinte:#f8eff0;--chrome-linea:#e4c8cc}</style><p>La <strong>impedancia</strong> (Z) describe la oposición de un circuito, o de una parte de él, a la corriente sinusoidal: es lo que hacen juntas R, Xₗ y X꜀. Relaciona tensión e intensidad eficaces y contiene también su desfase. En la figura, el generador aplica una tensión U a la impedancia Z y por ella circula una intensidad I: el módulo de Z es el cociente U/I y su ángulo, φ = φᵤ − φᵢ, es lo que la tensión adelanta a la intensidad. Usaremos los fasores que ya conoces, sin volver a construirlos desde cero.</p><div class="quarto-figure quarto-figure-center">
+<style class="chrome-sda">.exe-content{--chrome:#943d48;--chrome-osc:#752933;--chrome-tinte:#f8eff0;--chrome-linea:#e4c8cc}</style><p>La <strong>impedancia</strong> (Z) describe la oposición de un circuito, o de una parte de él, a la corriente sinusoidal: es lo que hacen juntas R, Xₗ y X꜀. Relaciona tensión e intensidad eficaces y contiene también su desfase. En la figura, el generador aplica una tensión U a la impedancia Z y por ella circula una intensidad I: el módulo de Z es el cociente U/I y su ángulo, φ = φᵤ − φᵢ, es lo que la tensión adelanta a la intensidad.</p><div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/circuito1.png" width="400"/></p>
+<p><img alt="Generador de tensión U con fase φᵤ conectado a una impedancia Z, por la que circula una intensidad I con fase φᵢ." class="img-fluid figure-img" src="../content/resources/circuito1.png" width="400"/></p>
 <figcaption>Circuito con Impedancia</figcaption>
 </figure>
 </div><div class="marco-formula"><p class="formula-bloque">\[I=\frac{U}{Z},\qquad \varphi=\varphi_U-\varphi_I\]</p></div><section class="level2" data-number="4.1" id="triángulo-de-impedancias">
 <h2 class="" data-number="4.1">Triángulo de impedancias</h2>
 <div class="marco marco-teoria"><p class="marco-titulo">Observación</p>
-<p>La impedancia no representa una onda que oscile. La dibujaremos como un vector fijo con dos datos:</p>
+<p>La impedancia no es una onda: no cambia con el tiempo. Por eso se dibuja como una flecha quieta, con dos datos:</p>
 <ul>
 <li>El <strong>módulo (</strong><span class="math inline">\(Z\)</span>), que representa el cociente entre la tensión y la intensidad que soporta la impedancia. En nuestros cálculos se usan valores eficaces de tensión e intensidad.</li>
 <li>El <strong>argumento (</strong><span class="math inline">\(\varphi\)</span>), que representa el <strong>desfase entre el fasor tensión y el fasor intensidad</strong>.</li>
@@ -68,7 +68,7 @@
 <p>Si dibujamos ese vector, podremos ver gráficamente que la componente horizontal correspondería con la <strong>resistencia</strong> y la vertical con la <strong>reactancia</strong> (si es positiva sería inductiva y si es negativa sería capacitiva) del circuito. Esta representación se denomina “triángulo de impedancias” y tiene este aspecto:</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/triangulo_impedancias.png" width="400"/></p>
+<p><img alt="Flecha Z desde el origen con un ángulo φ sobre la horizontal; su parte horizontal es R y su parte vertical es X." class="img-fluid figure-img" src="../content/resources/triangulo_impedancias.png" width="400"/></p>
 <figcaption>Triángulo de impedancias</figcaption>
 </figure>
 </div>
@@ -87,7 +87,7 @@ X=Z \cdot {\operatorname{sen}} \varphi
 </ul>
 </section><section id="fresnel-construccion"><h2>Construir el diagrama de Fresnel</h2>
 <p>El <strong>diagrama de Fresnel</strong> es el dibujo de los fasores de un circuito; también lo verás llamado <strong>diagrama fasorial</strong> o diagrama vectorial: son tres nombres de lo mismo. El triángulo de impedancias se dibuja con las mismas reglas.</p>
-<p>Configura la calculadora en DEG para obtener los ángulos en grados. Dibuja R horizontal y X vertical: hacia arriba si X &gt; 0, hacia abajo si X &lt; 0. La diagonal tiene módulo Z; su ángulo es φ. Para pasar al diagrama de tensiones de un circuito serie, toma la corriente como referencia y multiplica R y X por I. Las tensiones se suman como vectores, no como números positivos.</p><p class="formula-bloque">\[Z=\sqrt{R^2+X^2},\quad\varphi=\arctan(X/R)\]</p><p>Con φ &gt; 0 la corriente retrasa a la tensión: carácter inductivo. Con φ &lt; 0, adelanta: carácter capacitivo.</p><div class="bloque bloque-resuelto"><p class="bloque-titulo">Ejemplo</p>
+<p>Configura la calculadora en DEG para obtener los ángulos en grados. Dibuja R horizontal y X vertical: hacia arriba si X &gt; 0, hacia abajo si X &lt; 0. La diagonal tiene módulo Z; su ángulo es φ. Si multiplicas los tres lados del triángulo por la corriente, obtienes el diagrama de tensiones del circuito serie: la forma es la misma. Por eso las tensiones se suman como flechas: 3 V y 4 V en ángulo recto dan 5 V, no 7 V.</p><p class="formula-bloque">\[Z=\sqrt{R^2+X^2},\quad\varphi=\arctan(X/R)\]</p><p>Con φ &gt; 0 la corriente retrasa a la tensión: carácter inductivo. Con φ &lt; 0, adelanta: carácter capacitivo.</p><div class="bloque bloque-resuelto"><p class="bloque-titulo">Ejemplo</p>
 <p><strong>Determina el valor de la resistencia y reactancia de una impedancia que está sometida a una tensión de 220 V y por la que circula una intensidad de 10 A. Se sabe que la tensión está adelantada 30º con respecto a la intensidad.</strong></p>
 <p><em>Solución:</em></p>
 <p>Aplicando la definición de impedancia (en módulos), tenemos: <span class="math display">\[Z = \frac{U}{I} = \frac{220}{10} = 22 \ \Omega\]</span></p>
@@ -135,7 +135,7 @@ X &= 11 \ \Omega
 <li><span class="math inline">\(X\)</span> <strong>es la reactancia:</strong> se mide también en ohmios (<span class="math inline">\(\Omega\)</span>) y se puede calcular como <span class="math inline">\(X=Z \cdot {\operatorname{sen}} \varphi\)</span>. Según el valor que tome la reactancia, la impedancia puede ser:
 <ul>
 <li><strong>Impedancia inductiva:</strong> cuando <span class="math inline">\(X>0\)</span> y, por lo tanto <span class="math inline">\(\varphi >0\)</span>, <strong>la tensión está en avance con respecto a la intensidad.</strong></li>
-<li><strong>Impedancia capacitiva:</strong> cuando <span class="math inline">\(X<0\)</span> y, por lo tanto, <span class="math inline">\(\varphi <0\)</span>, <strong>la tensión está en retraso con respecto a la intensidad</strong> o, lo que lo mismo, la intensidad va por delante de la tensión.</li>
+<li><strong>Impedancia capacitiva:</strong> cuando <span class="math inline">\(X<0\)</span> y, por lo tanto, <span class="math inline">\(\varphi <0\)</span>, <strong>la tensión está en retraso con respecto a la intensidad</strong> o, lo que es lo mismo, la intensidad va por delante de la tensión.</li>
 </ul></li>
 </ul>
 
@@ -201,7 +201,8 @@ X &= 11 \ \Omega
 </section>
 </details>
 <div class="bloque bloque-actividad"><p class="bloque-titulo">🏠 Ejercicios Propuestos</p>
-<p>Intenta resolver los siguientes problemas para afianzar el manejo de impedancias. Se resuelven con el triángulo de impedancias; la forma binómica (con j) que aparece en algunas soluciones es de la ampliación.</p>
+<p>En clase hacemos el <strong>1</strong> y el <strong>7</strong>; para casa, el <strong>2</strong> y el <strong>6</strong>. El <strong>8</strong> lo harás cuando veas el circuito paralelo. El 4 y el 5 son ampliación.</p>
+<p>Se resuelven con el triángulo de impedancias; la forma binómica (con j) que aparece en algunas soluciones es de la ampliación.</p>
 <p><strong>1. Circuito R-C Serie</strong></p>
 <div style="margin-top: -1em;">
 </div>
@@ -227,15 +228,15 @@ X &= 11 \ \Omega
 </ol>
 <ul>
 <li><em>Solución (<span class="math inline">\(60 \text{Hz}\)</span>):</em> <span class="math inline">\(\vec{Z} = 8,54 \angle 62,05^\circ \ \Omega\)</span> (en forma binómica, <span class="math inline">\(4 + 7,54 \mathrm{j} \ \Omega\)</span>).</li>
+<li><em>Solución (<span class="math inline">\(120 \text{Hz}\)</span>):</em> <span class="math inline">\(\vec{Z} = 15,60 \angle 75,14^\circ \ \Omega\)</span> (en forma binómica, <span class="math inline">\(4 + 15,08 \mathrm{j} \ \Omega\)</span>).</li>
 </ul>
-<div class="bloque bloque-nota"><p class="bloque-titulo">Más ejercicios</p><p><strong>Para practicar más:</strong> ejercicios 1, 2, 6 y 7; el 8, cuando hayas estudiado el circuito RLC paralelo, porque suma corrientes de ramas en paralelo. <strong>Para ampliar:</strong> ejercicios 4 y 5, asociaciones mixtas.</p></div>
 <p><strong>4. Impedancia Mixta</strong></p>
 <div style="margin-top: -1em;">
 </div>
 <p>Calcula la impedancia total de los siguientes circuitos e indica si tienen carácter inductivo o capacitivo. Considera una frecuencia <span class="math inline">\(f=400 \ \text{Hz}\)</span>.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/ejercicio4.png" width="650"/></p>
+<p><img alt="Dos circuitos. El primero: resistencia de 50 Ω en serie con el paralelo de una bobina de 10 mH y un condensador de 10 μF. El segundo: bobina de 10 mH en serie con el paralelo de una resistencia de 50 Ω y un condensador de 10 μF." class="img-fluid figure-img" src="../content/resources/ejercicio4.png" width="650"/></p>
 <figcaption>Ejercicios Impedancia</figcaption>
 </figure>
 </div>
@@ -249,7 +250,7 @@ X &= 11 \ \Omega
 <p>Dibuja el diagrama fasorial correspondiente al circuito de la figura y calcula la tensión en la bobina.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/ejercicio5.png" width="350"/></p>
+<p><img alt="Generador con un condensador C en paralelo y, en otra rama, una resistencia R en serie con una bobina L." class="img-fluid figure-img" src="../content/resources/ejercicio5.png" width="350"/></p>
 <figcaption>Ejercicios Fasorial</figcaption>
 </figure>
 </div>
@@ -296,7 +297,7 @@ X &= 11 \ \Omega
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
-<p><img class="img-fluid figure-img" src="../content/resources/ejercicio8.png" width="350"/></p>
+<p><img alt="Generador que alimenta en paralelo una bobina L y una resistencia R. El amperímetro A₁ mide la corriente total, A₂ la de la bobina y A₃ la de la resistencia; el voltímetro mide la tensión común." class="img-fluid figure-img" src="../content/resources/ejercicio8.png" width="350"/></p>
 <figcaption>Ejercicios Paralelo</figcaption>
 </figure>
 </div>

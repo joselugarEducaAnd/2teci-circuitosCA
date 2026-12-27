@@ -74,6 +74,12 @@
 <h3 class="" data-number="3.2">Respuesta de una bobina</h3>
 <p>La característica básica de una bobina es su <strong>inductancia</strong>, que se denota mediante la letra <strong>L</strong> y se mide en <strong>henrios (H)</strong>; en muchos enunciados se la llama <strong>coeficiente de autoinducción</strong>. En corriente alterna, sin embargo, no basta con este valor sino que su respuesta será diferente para distintas frecuencias de funcionamiento.</p>
 <p>En corriente alterna, la bobina se opone al paso de la corriente con su <strong>reactancia inductiva</strong>, <span class="math inline">\(X_L=\omega L=2\pi f L\)</span>, que se mide en ohmios y crece con la frecuencia: a más frecuencia, más se opone. En una bobina ideal se cumple U = Xₗ·I, como la ley de Ohm con Xₗ en lugar de R, y la tensión adelanta 90° a la intensidad. Por ejemplo, una bobina de 0,2 H conectada a 230 V y 50 Hz tiene Xₗ = 2π·50·0,2 ≈ 62,8 Ω, así que por ella circulan I = 230/62,8 ≈ 3,66 A, retrasados 90° respecto a la tensión.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
+<p><a href="../content/resources/foto_bobina_balasto.jpg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Caja metálica blanca con bornes; en la etiqueta se lee 230 V, 50 Hz, 0,80 A y λ 0,50." class="img-fluid figure-img" src="../content/resources/foto_bobina_balasto.jpg" style="width:100%;max-width:420px"/></a></p>
+<figcaption>Balasto de una farola: por dentro es una bobina. En la etiqueta, λ es el factor de potencia, que verás en la página de potencia. Foto: Ипе, <a href="https://commons.wikimedia.org/wiki/File:E125_80LUP_230V.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener">CC BY-SA 3.0</a>. <a href="../content/resources/foto_bobina_balasto.jpg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
+</div>
 <details class="ampliacion"><summary><strong>Para ampliar: deducción mediante cálculo</strong></summary>
 <p>Si a una bobina de valor <strong>L henrios (H)</strong> se la somete a una intensidad sinusoidal de <strong>valor eficaz I</strong> y <strong>pulsación ω</strong>, la intensidad instantánea que circula por la bobina es:</p>
 <p><span class="math display">\[
@@ -111,6 +117,12 @@ X_L=\omega \cdot L
 <h3 class="" data-number="3.3">Respuesta de un condensador</h3>
 <p>La característica básica de un condensador es su <strong>capacitancia</strong> o capacidad, que se denota mediante la letra <strong>C</strong> y se mide en <strong>faradios (F)</strong>. En corriente alterna, sin embargo, no basta con este valor sino que su respuesta será diferente para distintas frecuencias de funcionamiento.</p>
 <p>En corriente alterna, el condensador se opone al paso de la corriente con su <strong>reactancia capacitiva</strong>, <span class="math inline">\(X_C=1/(\omega C)=1/(2\pi f C)\)</span>, que también se mide en ohmios pero disminuye con la frecuencia: a más frecuencia, menos se opone. En un condensador ideal se cumple I = U/X꜀, y la intensidad adelanta 90° a la tensión. Por ejemplo, un condensador de 30 μF conectado a 230 V y 50 Hz tiene X꜀ = 1/(2π·50·30·10⁻⁶) ≈ 106,1 Ω, así que por él circulan I = 230/106,1 ≈ 2,17 A, adelantados 90° respecto a la tensión.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
+<p><a href="../content/resources/foto_condensador_motor.jpg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Cilindro negro con dos bornes en un extremo; en el lateral se lee 540-648 μF y 330 VAC." class="img-fluid figure-img" src="../content/resources/foto_condensador_motor.jpg" style="width:100%;max-width:460px"/></a></p>
+<figcaption>Condensador de arranque de un motor: entre 540 y 648 μF, para 330 V de corriente alterna. Foto: Elcap, <a href="https://commons.wikimedia.org/wiki/File:Motor-Start-Capacitor.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.es" target="_blank" rel="noopener">CC0</a>. <a href="../content/resources/foto_condensador_motor.jpg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
+</div>
 <details class="ampliacion"><summary><strong>Para ampliar: deducción mediante cálculo</strong></summary>
 <p>Si a un condensador de valor <strong>C faradios (F)</strong> se le somete a una tensión sinusoidal de valor eficaz U y pulsación ω, la tensión instantánea aplicada al condensador es: <span class="math display">\[u(t) = (\sqrt{2} U) \cdot {\operatorname{sen}}(\omega t + \varphi)\]</span></p>
 <p>Aplicando la ley que rige un condensador, <span class="math inline">\(i(t) = C \cdot du(t) / dt\)</span>, la intensidad instantánea que circula por el condensador es: <span class="math display">\[
@@ -159,19 +171,19 @@ X_C=\frac{1}{\omega \cdot C}
 <tbody>
 <tr class="odd">
 <td style="text-align: center;"><strong>Resistencia (<span class="math inline">\(R\)</span>)</strong></td>
-<td style="text-align: center;"><img class="img-fluid" src="../content/resources/icono_fasor_R.png" width="100"/></td>
+<td style="text-align: center;"><img alt="Resistencia: las flechas de U e I son paralelas y van en el mismo sentido." class="img-fluid" src="../content/resources/icono_fasor_R.png" width="100"/></td>
 <td style="text-align: center;"><span class="math inline">\(R\)</span></td>
 <td style="text-align: center;"><span class="math inline">\(0^\circ\)</span></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;"><strong>Bobina (<span class="math inline">\(L\)</span>)</strong></td>
-<td style="text-align: center;"><img class="img-fluid" src="../content/resources/icono_fasor_L.png" width="100"/></td>
+<td style="text-align: center;"><img alt="Bobina: I en horizontal y U hacia arriba, 90° adelantada." class="img-fluid" src="../content/resources/icono_fasor_L.png" width="100"/></td>
 <td style="text-align: center;"><span class="math inline">\(X_L = \omega \cdot L\)</span></td>
 <td style="text-align: center;"><span class="math inline">\(+\pi/2 \ (+90^\circ)\)</span></td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;"><strong>Condensador (<span class="math inline">\(C\)</span>)</strong></td>
-<td style="text-align: center;"><img class="img-fluid" src="../content/resources/icono_fasor_C.png" width="100"/></td>
+<td style="text-align: center;"><img alt="Condensador: I en horizontal y U hacia abajo, 90° retrasada." class="img-fluid" src="../content/resources/icono_fasor_C.png" width="100"/></td>
 <td style="text-align: center;"><span class="math inline">\(X_C = \frac{1}{\omega \cdot C}\)</span></td>
 <td style="text-align: center;"><span class="math inline">\(-\pi/2 \ (-90^\circ)\)</span></td>
 </tr>
