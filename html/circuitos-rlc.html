@@ -299,7 +299,7 @@ Disponemos de una resistencia <span class="math inline">\(R=8 \ \Omega\)</span>,
 </div>
 
 </details>
-<div class="bloque bloque-resuelto" id="ejemplo-paralelo-corrientes"><p class="bloque-titulo">Ejemplo paso a paso: RLC paralelo</p><p>R = 20 Ω, L = 100/π mH, C = 1/(2π) mF, f = 50 Hz y U = 230 V eficaces. Calcula las corrientes de rama, la corriente total, su desfase y la impedancia equivalente.</p><p><strong>1. Reactancias.</strong> Xₗ = 2π·50·(100/π)·10⁻³ = 10 Ω; X꜀ = 1/[2π·50·(1/(2π))·10⁻³] = 20 Ω.</p><p><strong>2. Corrientes.</strong> Iᵣ = 230/20 = 11,5 A a 0°; Iₗ = 230/10 = 23 A a −90°; I꜀ = 230/20 = 11,5 A a +90°.</p><p><strong>3. Suma fasorial.</strong> Componente horizontal: 11,5 A. Componente vertical: 11,5 − 23 = −11,5 A.</p><p class="formula-bloque">\[I=\sqrt{11,5^2+(-11,5)^2}=16,26\ \mathrm{A}\]</p><p class="formula-bloque">\[\varphi_I=\arctan(-11,5/11,5)=-45^\circ\]</p><p><strong>4. Interpretación y comprobación.</strong> La corriente retrasa 45°: el circuito es inductivo. Z = U/I = 230/16,26 ≈ 14,14 Ω y φ = +45°. La corriente total no es 11,5 + 23 + 11,5 A: las componentes reactivas se oponen.</p><div class="quarto-figure quarto-figure-center">
+<div class="bloque bloque-resuelto" id="ejemplo-paralelo-corrientes"><p class="bloque-titulo">Ejemplo paso a paso: RLC paralelo</p><p>R = 20 Ω, L = 100/π mH, C = 1/(2π) mF, f = 50 Hz y U = 230 V eficaces. Calcula las corrientes de rama, la corriente total, su desfase y la impedancia equivalente.</p><p><strong>1. Reactancias.</strong> Xₗ = 2π·50·(100/π)·10⁻³ = 10 Ω; X꜀ = 1/[2π·50·(1/(2π))·10⁻³] = 20 Ω.</p><p><strong>2. Corrientes.</strong> Iᵣ = 230/20 = 11,5 A a 0°; Iₗ = 230/10 = 23 A a −90°; I꜀ = 230/20 = 11,5 A a +90°.</p><p><strong>3. Suma fasorial.</strong> Componente horizontal: 11,5 A. Componente vertical: 11,5 − 23 = −11,5 A.</p><p class="formula-bloque">\[I=\sqrt{11,5^2+(-11,5)^2}=16,26\ \mathrm{A}\]</p><p class="formula-bloque">\[\varphi_I=\arctan(-11,5/11,5)=-45^\circ\]</p><p><strong>4. Interpretación y comprobación.</strong> La corriente retrasa 45°: el circuito es inductivo. Z = U/I ≈ 14,14 Ω (con I sin redondear) y φ = +45°. La corriente total no es 11,5 + 23 + 11,5 A: las componentes reactivas se oponen.</p><div class="quarto-figure quarto-figure-center">
 <figure class="figure" style="display:block;text-align:center;margin-left:auto;margin-right:auto">
 <p><img alt="Triángulo del ejemplo: Iᵣ = 11,5 A en horizontal, I꜀ − Iₗ = −11,5 A hacia abajo e I = 16,26 A como hipotenusa, con φᵢ = −45°." class="img-fluid figure-img" src="../content/resources/triangulo_paralelo_real.png" style="width:90.0%"/></p>
 <figcaption>Triángulo de Corrientes</figcaption>
@@ -314,7 +314,7 @@ Se conectan en paralelo una resistencia <span class="math inline">\(R=20 \ \Omeg
    <strong>a)</strong> Calcula la corriente que circula por cada rama (<span class="math inline">\(\vec{I}_R, \vec{I}_L, \vec{I}_C\)</span>).<br/>
    <strong>b)</strong> Calcula la corriente total mediante suma vectorial. Dibuja el diagrama fasorial.<br/>
    </p><details><summary>Comprobar</summary>
-<p> <span class="math inline">\(I_R=5 \ \text{A} \angle 0^\circ\)</span>; <span class="math inline">\(I_L=10 \ \text{A} \angle -90^\circ\)</span>; <span class="math inline">\(I_C=5 \ \text{A} \angle 90^\circ\)</span>; <span class="math inline">\(I_{total}=7,07 \ \text{A} \angle -45^\circ\)</span>.</p>
+<p> <span class="math inline">\(I_R=5 \ \text{A} \angle 0^\circ\)</span>; <span class="math inline">\(I_L=10 \ \text{A} \angle -90^\circ\)</span>; <span class="math inline">\(I_C=5 \ \text{A} \angle 90^\circ\)</span>; <span class="math inline">\(I_{total}=7,071 \ \text{A} \angle -45^\circ\)</span>.</p>
 </details></div><details class="ampliacion"><summary>Para ampliar: resolver el mismo ejemplo con admitancias</summary>
 <p><strong>Enunciado:</strong> En un circuito RLC paralelo con <span class="math inline">\(R=20\ \Omega\)</span>, <span class="math inline">\(L=100/\pi\ \text{mH}\)</span> y <span class="math inline">\(C=1/(2\pi)\ \text{mF}\)</span>, funcionando a <span class="math inline">\(f=50\ \text{Hz}\)</span> y conectado a <span class="math inline">\(U=230\ \text{V}\)</span>, calcula:<br/>
     <strong>a)</strong> Admitancia e Impedancia equivalente.<br/>
@@ -332,9 +332,9 @@ X_C &= 20\ \Omega \Rightarrow B_C = \frac{1}{X_C} = 0,05\ \text{S}
 \]</span></p>
 <p><strong>a) Admitancia (<span class="math inline">\(\vec{Y}\)</span>) e Impedancia (<span class="math inline">\(\vec{Z}\)</span>):</strong> <span class="math display">\[
 \vec{Y} = G + \mathrm{j}(B_C - B_L) = 0,05 + \mathrm{j}(0,05 - 0,1) = 0,05 - \mathrm{j}0,05\ \text{S}
-\]</span> En polar: <span class="math inline">\(\vec{Y} = \sqrt{0,05^2 + 0,05^2} \angle \arctan(-1) = 0,0707 \angle -45^\circ\ \text{S}\)</span>.</p>
+\]</span> En polar: <span class="math inline">\(\vec{Y} = \sqrt{0,05^2 + 0,05^2} \angle \arctan(-1) = 0,07071 \angle -45^\circ\ \text{S}\)</span>.</p>
 <p>La impedancia es la inversa: <span class="math display">\[
-\vec{Z} = \frac{1}{\vec{Y}} = \frac{1}{0,0707 \angle -45^\circ} = 14,14 \angle 45^\circ\ \Omega \quad (= 10 + \mathrm{j}10\ \Omega)
+\vec{Z} = \frac{1}{\vec{Y}} = \frac{1}{0,07071 \angle -45^\circ} = 14,14 \angle 45^\circ\ \Omega \quad (= 10 + \mathrm{j}10\ \Omega)
 \]</span></p>
 <p><strong>b) Corrientes de Rama:</strong> Tomando <span class="math inline">\(\vec{U} = 230 \angle 0^\circ\ \text{V}\)</span>: <span class="math display">\[
 \begin{aligned}
@@ -501,7 +501,7 @@ Una bobina real tiene una resistencia interna de <span class="math inline">\(30 
    <strong>a)</strong> Calcula la impedancia compleja de la bobina (<span class="math inline">\(\vec{Z}_{\text{bobina}}\)</span>) y la del condensador (<span class="math inline">\(\vec{Z}_C\)</span>).<br/>
    <strong>b)</strong> Obtén la impedancia total del circuito y la intensidad.<br/>
    <strong>c)</strong> ¿El circuito se comporta globalmente como inductivo o capacitivo?<br/>
-   <em>Soluciones:</em> <span class="math inline">\(\vec{Z}_{\text{bobina}}=30+\mathrm{j}40 \ \Omega\)</span>; <span class="math inline">\(\vec{Z}_C=-\mathrm{j}63,66 \ \Omega\)</span>; <span class="math inline">\(\vec{Z}_T=30-\mathrm{j}23,66 \ \Omega\)</span>; <span class="math inline">\(I=6,02 \ \text{A}\)</span>; Capacitivo.</p>
+   <em>Soluciones (con L = 0,4/π H):</em> <span class="math inline">\(\vec{Z}_{\text{bobina}}=30+\mathrm{j}40 \ \Omega\)</span>; <span class="math inline">\(\vec{Z}_C=-\mathrm{j}63,66 \ \Omega\)</span>; <span class="math inline">\(\vec{Z}_T=30-\mathrm{j}23,66 \ \Omega\)</span>; <span class="math inline">\(I=6,020 \ \text{A}\)</span>; Capacitivo.</p>
 <hr/>
 </section>
 <section class="level3 unnumbered" id="circuitos-paralelo">
@@ -512,7 +512,7 @@ Un circuito paralelo está formado por una conductancia <span class="math inline
    <strong>a)</strong> Determina la susceptancia del condensador (<span class="math inline">\(B_C\)</span>) en Siemens.<br/>
    <strong>b)</strong> Calcula la admitancia total <span class="math inline">\(\vec{Y}\)</span> en forma binómica y polar.<br/>
    <strong>c)</strong> Determina la intensidad total y la impedancia equivalente del conjunto.<br/>
-   <em>Soluciones:</em> <span class="math inline">\(B_C=0,05 \ \text{S}\)</span>; <span class="math inline">\(\vec{Y}=0,03+\mathrm{j}0,01 \ \text{S}\)</span>, en polar <span class="math inline">\(0,0316 \angle 18,43^\circ \ \text{S}\)</span>; <span class="math inline">\(I=6,32 \ \text{A}\)</span>; <span class="math inline">\(\vec{Z}_{eq}=31,62 \angle -18,43^\circ \ \Omega\)</span>.</p>
+   <em>Soluciones:</em> <span class="math inline">\(B_C=0,05 \ \text{S}\)</span>; <span class="math inline">\(\vec{Y}=0,03+\mathrm{j}0,01 \ \text{S}\)</span>, en polar <span class="math inline">\(0,03162 \angle 18,43^\circ \ \text{S}\)</span>; <span class="math inline">\(I=6,325 \ \text{A}\)</span>; <span class="math inline">\(\vec{Z}_{eq}=31,62 \angle -18,43^\circ \ \Omega\)</span>.</p>
 </section>
 </div>
 </section>
